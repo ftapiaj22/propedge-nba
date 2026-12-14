@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Fetch NBA player game logs and calculate recent hit rates for PropEdge.
+"""Refresh PropEdge's NBA schedule and recent player game logs from Big Balls Sports Data.
 
-The API key is read only from the SPORTS_DATA_API_KEY environment variable.
-This first integration deliberately seeds the players already shown in the prototype.
+Uses only the free NBA leaderboard, match-list and player game-log routes.
+The API key is read from SPORTS_DATA_API_KEY (GitHub Actions secret).
 """
 import json
 import os
@@ -16,118 +16,170 @@ from urllib.error import HTTPError, URLError
 
 BASE = "https://api.bigballsdata.com"
 KEY = os.environ.get("SPORTS_DATA_API_KEY")
-OUT = Path("data/nba_recent_stats.json")
-PLAYERS = [
-    "Tyrese Maxey", "Joel Embiid", "Anthony Black", "Desmond Bane",
-    "Jalen Suggs", "Wendell Carter Jr."
-]
+DATA = Path("data")
+STATS_OUT = DATA / "nba_recent_stats.json"
+SCHEDULE_OUT = DATA / "nba_schedule.json"
+LEADER_STATS = ("pts", "reb", "ast", "per", "fg_pct", "ts_pct")
+PLAYER_CAP = 150
+SLEEP_SECONDS = 0.66  # keep below the documented 100 requests/minute burst
 MARKETS = {
-    "points": ("pts",),
-    "rebounds": ("reb",),
-    "assists": ("ast",),
-    "steals": ("stl",),
-    "blocks": ("blk",),
-    "three_pointers": ("fg3m",),
+    "points": "pts", "rebounds": "reb", "assists": "ast",
+    "steals": "stl", "blocks": "blk", "three_pointers": "fg3m",
 }
-WINDOWS = (5, 10, 20)
+TEAM_ABBR = {
+    "Atlanta Hawks":"ATL", "Boston Celtics":"BOS", "Brooklyn Nets":"BKN",
+    "Charlotte Hornets":"CHA", "Chicago Bulls":"CHI", "Cleveland Cavaliers":"CLE",
+    "Dallas Mavericks":"DAL", "Denver Nuggets":"DEN", "Detroit Pistons":"DET",
+    "Golden State Warriors":"GSW", "Houston Rockets":"HOU", "Indiana Pacers":"IND",
+    "Los Angeles Clippers":"LAC", "LA Clippers":"LAC", "Los Angeles Lakers":"LAL",
+    "Memphis Grizzlies":"MEM", "Miami Heat":"MIA", "Milwaukee Bucks":"MIL",
+    "Minnesota Timberwolves":"MIN", "New Orleans Pelicans":"NOP", "New York Knicks":"NYK",
+    "Oklahoma City Thunder":"OKC", "Orlando Magic":"ORL", "Philadelphia 76ers":"PHI",
+    "Phoenix Suns":"PHX", "Portland Trail Blazers":"POR", "Sacramento Kings":"SAC",
+    "San Antonio Spurs":"SAS", "Toronto Raptors":"TOR", "Utah Jazz":"UTA",
+    "Washington Wizards":"WAS",
+}
 
 def get_json(path, params=None):
     if not KEY:
-        raise RuntimeError("SPORTS_DATA_API_KEY is not configured.")
-    url = BASE + path
-    if params:
-        url += "?" + urlencode(params)
-    req = Request(url, headers={
-        "Authorization": f"Bearer {KEY}",
-        "Accept": "application/json",
-        "User-Agent": "PropEdge-NBA/1.0"
-    })
+        raise RuntimeError("SPORTS_DATA_API_KEY is not configured in GitHub Actions secrets.")
+    url = BASE + path + (("?" + urlencode(params)) if params else "")
+    req = Request(url, headers={"Authorization": f"Bearer {KEY}", "Accept":"application/json", "User-Agent":"PropEdge-NBA/1.1"})
     try:
-        with urlopen(req, timeout=30) as response:
+        with urlopen(req, timeout=35) as response:
             return json.loads(response.read().decode("utf-8"))
     except HTTPError as e:
         body = e.read().decode("utf-8", "replace")
-        raise RuntimeError(f"API returned HTTP {e.code}: {body[:800]}") from e
+        raise RuntimeError(f"API returned HTTP {e.code} for {path}: {body[:500]}") from e
     except URLError as e:
         raise RuntimeError(f"Could not reach Big Balls API: {e}") from e
 
-def rows_from(payload):
-    if isinstance(payload, list):
-        return payload
-    if isinstance(payload, dict):
-        data = payload.get("data", [])
-        if isinstance(data, list):
-            return data
-        if isinstance(data, dict):
-            for key in ("players", "games", "results", "rows"):
-                if isinstance(data.get(key), list):
-                    return data[key]
+def data_object(payload):
+    return payload.get("data", {}) if isinstance(payload, dict) else {}
+
+def list_rows(payload, keys=()):
+    data = data_object(payload)
+    if isinstance(data, list):
+        return data
+    if isinstance(data, dict):
+        for key in keys:
+            if isinstance(data.get(key), list):
+                return data[key]
     return []
 
-def player_id(player):
-    for key in ("id", "uuid", "player_id"):
-        if player.get(key):
-            return str(player[key])
-    return None
+def get_team(team):
+    if isinstance(team, str):
+        name = team
+        abbr = TEAM_ABBR.get(name, "")
+    elif isinstance(team, dict):
+        name = team.get("name") or team.get("full_name") or team.get("display_name") or ""
+        abbr = team.get("abbreviation") or team.get("abbr") or team.get("short_name") or TEAM_ABBR.get(name, "")
+    else:
+        name, abbr = "", ""
+    return {"name": name, "abbr": abbr}
 
-def main():
-    results = []
-    errors = []
-    for name in PLAYERS:
-        try:
-            search = get_json("/v1/players", {
-                "sport": "basketball", "league": "nba", "name": name
-            })
-            candidates = rows_from(search)
-            # Match the requested name as closely as possible.
-            exact = [p for p in candidates if str(p.get("name", "")).casefold() == name.casefold()]
-            player = (exact or candidates or [None])[0]
-            if not player or not player_id(player):
-                errors.append({"player": name, "error": "No player UUID returned by /v1/players"})
-                continue
+def normalize_schedule(match):
+    home = get_team(match.get("home") or match.get("home_team"))
+    away = get_team(match.get("away") or match.get("away_team"))
+    when = (match.get("start_time") or match.get("scheduled_at") or match.get("tipoff") or
+            match.get("date") or match.get("game_date") or match.get("commence_time") or "")
+    status = str(match.get("status") or "scheduled")
+    return {
+        "id": match.get("id") or match.get("match_id"),
+        "date_time": when,
+        "status": status,
+        "home": home,
+        "away": away,
+        "league": match.get("league") or "nba",
+    }
 
-            pid = player_id(player)
-            log_payload = get_json(f"/v1/players/{pid}/gamelog")
-            games = rows_from(log_payload)
-            games = [g for g in games if g.get("min_played") not in (None, 0, "0")]
-            games.sort(key=lambda g: str(g.get("date", "")), reverse=True)
-
-            market_data = {}
-            for market, fields in MARKETS.items():
-                values = []
-                for g in games[:20]:
-                    value = g.get(fields[0])
-                    if isinstance(value, (int, float)):
-                        values.append(value)
-                market_data[market] = {
-                    "average_l5": round(sum(values[:5]) / len(values[:5]), 2) if values[:5] else None,
-                    "average_l10": round(sum(values[:10]) / len(values[:10]), 2) if values[:10] else None,
-                    "average_l20": round(sum(values[:20]) / len(values[:20]), 2) if values[:20] else None,
-                    "game_values": values[:20],
-                    "dates": [g.get("date") for g in games[:20]],
-                }
-            results.append({
-                "player": name,
-                "player_id": pid,
-                "team": player.get("team") or player.get("team_name"),
-                "games_available": len(games),
-                "markets": market_data,
-            })
-            time.sleep(0.15)
-        except Exception as e:
-            errors.append({"player": name, "error": str(e)})
-
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    payload = {
+def collect_schedule():
+    payload = get_json("/v1/matches", {"sport":"basketball", "league":"nba", "limit":100})
+    rows = list_rows(payload, ("matches", "games", "results", "rows"))
+    normalized = []
+    for row in rows:
+        league = str(row.get("league") or "nba").lower()
+        if league not in ("nba", "national basketball association"):
+            continue
+        game = normalize_schedule(row)
+        if game["home"]["name"] and game["away"]["name"]:
+            normalized.append(game)
+    normalized.sort(key=lambda g: g.get("date_time") or "")
+    return {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "source": "Big Balls Sports Data",
-        "season_scope": "API default; verify season parameter before expanding",
-        "players": results,
-        "errors": errors,
-        "note": "Rolling averages are real game-log summaries. Hit rates versus a prop line are calculated by the app once a line is supplied."
+        "games": normalized,
+        "note": "Official NBA match-list response. The website filters by the selected date; status and time are displayed only when supplied by the API."
     }
-    OUT.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    print(f"Saved {len(results)} players; {len(errors)} lookup errors to {OUT}")
+
+def collect_leaders():
+    players = {}
+    errors = []
+    for stat in LEADER_STATS:
+        try:
+            payload = get_json("/v1/nba/leaders", {"stat":stat, "limit":100})
+            leaders = list_rows(payload, ("leaders", "players", "results", "rows"))
+            for row in leaders:
+                p = row.get("player") if isinstance(row.get("player"), dict) else row
+                pid = p.get("id") or p.get("uuid") or p.get("player_id")
+                name = p.get("name")
+                if pid and name:
+                    team = get_team(row.get("team") or p.get("team"))
+                    players[str(pid)] = {"id":str(pid), "name":name, "team":team, "leader_stats":{stat:row.get("value")}}
+        except Exception as exc:
+            errors.append({"leader_stat":stat, "error":str(exc)})
+        time.sleep(0.15)
+    # Preserve broader stat-category coverage while keeping the free daily quota safe.
+    return list(players.values())[:PLAYER_CAP], errors
+
+def collect_player_log(player):
+    payload = get_json(f"/v1/players/{player['id']}/gamelog")
+    games = list_rows(payload, ("games", "gamelog", "results", "rows"))
+    games = [g for g in games if g.get("min_played") not in (None, 0, "0")]
+    games.sort(key=lambda g: str(g.get("date", "")), reverse=True)
+    markets = {}
+    for market, field in MARKETS.items():
+        values = [g.get(field) for g in games[:20] if isinstance(g.get(field), (int,float))]
+        markets[market] = {
+            "average_l5": round(sum(values[:5])/len(values[:5]), 2) if values[:5] else None,
+            "average_l10": round(sum(values[:10])/len(values[:10]), 2) if values[:10] else None,
+            "average_l20": round(sum(values[:20])/len(values[:20]), 2) if values[:20] else None,
+            "game_values": values[:20],
+            "dates": [g.get("date") for g in games[:20]],
+        }
+    return {
+        "player":player["name"], "player_id":player["id"],
+        "team":player["team"].get("name"), "team_abbr":player["team"].get("abbr"),
+        "games_available":len(games), "markets":markets,
+    }
+
+def main():
+    DATA.mkdir(parents=True, exist_ok=True)
+    errors = []
+    schedule = collect_schedule()
+    SCHEDULE_OUT.write_text(json.dumps(schedule, indent=2), encoding="utf-8")
+    players, leader_errors = collect_leaders()
+    errors.extend(leader_errors)
+    results = []
+    for i, player in enumerate(players, 1):
+        try:
+            results.append(collect_player_log(player))
+        except Exception as exc:
+            errors.append({"player":player["name"], "error":str(exc)})
+        if i < len(players):
+            time.sleep(SLEEP_SECONDS)
+    stats_payload = {
+        "updated_at":datetime.now(timezone.utc).isoformat(),
+        "source":"Big Balls Sports Data",
+        "player_pool":"Qualified NBA statistical leaders across points, rebounds, assists, PER, FG% and TS%; not a complete roster list.",
+        "players":results, "errors":errors,
+        "note":"Recent averages are calculated from actual player game logs. No sportsbook lines or model probabilities are inferred."
+    }
+    STATS_OUT.write_text(json.dumps(stats_payload, indent=2), encoding="utf-8")
+    print(f"Saved {len(schedule['games'])} NBA schedule rows to {SCHEDULE_OUT}")
+    print(f"Saved {len(results)} qualified NBA players; {len(errors)} errors to {STATS_OUT}")
+    if not schedule["games"]:
+        print("WARNING: API returned no normalized NBA schedule rows; inspect response schema/coverage.")
     if not results:
         print(json.dumps(errors, indent=2))
         sys.exit(1)
