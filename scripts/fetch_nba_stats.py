@@ -81,35 +81,80 @@ def get_team(team):
 def normalize_schedule(match):
     home = get_team(match.get("home") or match.get("home_team"))
     away = get_team(match.get("away") or match.get("away_team"))
-    when = (match.get("start_time") or match.get("scheduled_at") or match.get("tipoff") or
-            match.get("date") or match.get("game_date") or match.get("commence_time") or "")
-    status = str(match.get("status") or "scheduled")
+    when = (
+        match.get("kickoff_utc") or match.get("start_time") or
+        match.get("scheduled_at") or match.get("tipoff") or
+        match.get("date") or match.get("game_date") or
+        match.get("commence_time") or ""
+    )
+    status_value = match.get("status") or "scheduled"
+    if isinstance(status_value, dict):
+        status_value = status_value.get("description") or status_value.get("name") or "scheduled"
+    league_value = match.get("league") or "nba"
+    if isinstance(league_value, dict):
+        league_value = league_value.get("name") or league_value.get("code") or "nba"
     return {
         "id": match.get("id") or match.get("match_id"),
         "date_time": when,
-        "status": status,
+        "status": str(status_value),
         "home": home,
         "away": away,
-        "league": match.get("league") or "nba",
+        "league": str(league_value).lower(),
     }
-
 def collect_schedule():
-    payload = get_json("/v1/matches", {"sport":"basketball", "league":"nba", "limit":100})
-    rows = list_rows(payload, ("matches", "games", "results", "rows"))
-    normalized = []
-    for row in rows:
-        league = str(row.get("league") or "nba").lower()
-        if league not in ("nba", "national basketball association"):
-            continue
-        game = normalize_schedule(row)
-        if game["home"]["name"] and game["away"]["name"]:
-            normalized.append(game)
+    # League-scoped requests support page pagination. The first 100 rows
+    # were not enough to reliably cover the currently selected date.
+    by_id = {}
+    anonymous = []
+    page_size = 200
+
+    for page in range(1, 11):
+        payload = get_json(
+            "/v1/matches",
+            {
+                "sport": "basketball",
+                "league": "nba",
+                "limit": page_size,
+                "page": page,
+            },
+        )
+        rows = list_rows(payload, ("matches", "games", "results", "rows"))
+
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+
+            league_value = row.get("league") or "nba"
+            if isinstance(league_value, dict):
+                league_value = league_value.get("name") or league_value.get("code") or "nba"
+            league = str(league_value).strip().lower()
+            if league not in ("nba", "national basketball association"):
+                continue
+
+            game = normalize_schedule(row)
+            if not game["home"]["name"] or not game["away"]["name"] or not game["date_time"]:
+                continue
+
+            game_id = game.get("id")
+            if game_id:
+                by_id[str(game_id)] = game
+            else:
+                anonymous.append(game)
+
+        # A short page means there are no more rows to fetch.
+        if len(rows) < page_size:
+            break
+
+        time.sleep(0.2)
+
+    normalized = list(by_id.values()) + anonymous
     normalized.sort(key=lambda g: g.get("date_time") or "")
+
     return {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "source": "Big Balls Sports Data",
         "games": normalized,
-        "note": "Official NBA match-list response. The website filters by the selected date; status and time are displayed only when supplied by the API."
+        "note": "NBA schedule fetched from league-scoped, paginated match results. Website filters by the selected local date.",
     }
 
 def collect_leaders():
