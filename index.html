@@ -16,19 +16,7 @@
 <header class="head"><div class="brand"><div class="logo">⌁</div><div><h1>PropEdge <span style="color:var(--green)">NBA</span></h1><div class="sub">GAME-FIRST PROP SCANNER</div></div></div><span class="tag">MVP PROTOTYPE</span></header>
 <section class="intro"><h2>Start with the game. Find the props.</h2><p>Choose a matchup from the nightly slate. The board is organized by both teams, then player and stat category — no need to search for player names first.</p></section>
 <div class="layout">
-<aside class="panel"><h3>Tonight's NBA games</h3><div class="datebar"><input id="date" type="date" value="2026-12-14"><button class="tab" id="today">Tonight</button></div><div class="game-list" id="games">
-<button class="game" type="button"><div class="time">7:00 PM ET</div><div class="teams"><span>TOR</span><span class="vs">@</span><span>CHA</span></div><small>Toronto Raptors at Charlotte Hornets</small></button>
-<button class="game" type="button"><div class="time">7:00 PM ET</div><div class="teams"><span>BKN</span><span class="vs">@</span><span>DET</span></div><small>Brooklyn Nets at Detroit Pistons</small></button>
-<button class="game active" type="button"><div class="time">7:00 PM ET</div><div class="teams"><span>PHI</span><span class="vs">@</span><span>ORL</span></div><small>Philadelphia 76ers at Orlando Magic</small></button>
-<button class="game" type="button"><div class="time">7:30 PM ET</div><div class="teams"><span>WAS</span><span class="vs">@</span><span>BOS</span></div><small>Washington Wizards at Boston Celtics</small></button>
-<button class="game" type="button"><div class="time">8:00 PM ET</div><div class="teams"><span>MIA</span><span class="vs">@</span><span>CHI</span></div><small>Miami Heat at Chicago Bulls</small></button>
-<button class="game" type="button"><div class="time">8:00 PM ET</div><div class="teams"><span>MIL</span><span class="vs">@</span><span>DAL</span></div><small>Milwaukee Bucks at Dallas Mavericks</small></button>
-<button class="game" type="button"><div class="time">8:00 PM ET</div><div class="teams"><span>GSW</span><span class="vs">@</span><span>MEM</span></div><small>Golden State Warriors at Memphis Grizzlies</small></button>
-<button class="game" type="button"><div class="time">8:30 PM ET</div><div class="teams"><span>NYK</span><span class="vs">@</span><span>HOU</span></div><small>New York Knicks at Houston Rockets</small></button>
-<button class="game" type="button"><div class="time">9:00 PM ET</div><div class="teams"><span>ATL</span><span class="vs">@</span><span>PHX</span></div><small>Atlanta Hawks at Phoenix Suns</small></button>
-<button class="game" type="button"><div class="time">9:00 PM ET</div><div class="teams"><span>MIN</span><span class="vs">@</span><span>UTA</span></div><small>Minnesota Timberwolves at Utah Jazz</small></button>
-<button class="game" type="button"><div class="time">10:00 PM ET</div><div class="teams"><span>NOP</span><span class="vs">@</span><span>LAL</span></div><small>New Orleans Pelicans at Los Angeles Lakers</small></button>
-</div><div class="note">Demo slate for Monday, Dec. 14, 2026 (Eastern tip times), not a verified live schedule. This static list remains visible even in file previews that do not run JavaScript; interactive selection requires opening in a browser that runs scripts.</div></aside>
+<aside class="panel"><h3>Tonight's NBA games</h3><div class="datebar"><input id="date" type="date" value=""><button class="tab" id="today">Tonight</button></div><div class="game-list" id="games"><div class="empty">Loading the official NBA schedule…</div></div><div class="note">Schedule is loaded from Big Balls Sports Data. Games appear only when the API returns NBA match rows for the selected date.</div></aside>
 <section class="panel"><div class="board-head"><div><div class="match-title" id="matchTitle">Select a game</div><div class="match-sub" id="matchSub">Player props from both teams will appear here.</div></div><span class="tag" id="propCount">0 props</span></div>
 <div class="booktabs"><button class="tab active" data-book="PrizePicks">PrizePicks</button><button class="tab" data-book="FanDuel">FanDuel</button><button class="tab" data-book="Both">Compare both</button></div>
 <div class="teamtabs" id="teamTabs"><button class="tab active" data-team="ALL">Both teams</button><button class="tab" data-team="AWAY">Away team</button><button class="tab" data-team="HOME">Home team</button></div>
@@ -40,35 +28,45 @@
 <div class="foot">PropEdge NBA · Research only, not betting advice. Historical hit rates and model estimates will be shown only when backed by verified game logs and current lines.</div>
 </main>
 <script>
-const schedule=[
-['TOR','Toronto Raptors','CHA','Charlotte Hornets','7:00 PM ET'],
-['BKN','Brooklyn Nets','DET','Detroit Pistons','7:00 PM ET'],
-['PHI','Philadelphia 76ers','ORL','Orlando Magic','7:00 PM ET'],
-['WAS','Washington Wizards','BOS','Boston Celtics','7:30 PM ET'],
-['MIA','Miami Heat','CHI','Chicago Bulls','8:00 PM ET'],
-['MIL','Milwaukee Bucks','DAL','Dallas Mavericks','8:00 PM ET'],
-['GSW','Golden State Warriors','MEM','Memphis Grizzlies','8:00 PM ET'],
-['NYK','New York Knicks','HOU','Houston Rockets','8:30 PM ET'],
-['ATL','Atlanta Hawks','PHX','Phoenix Suns','9:00 PM ET'],
-['MIN','Minnesota Timberwolves','UTA','Utah Jazz','9:00 PM ET'],
-['NOP','New Orleans Pelicans','LAL','Los Angeles Lakers','10:00 PM ET']
-];
-// A few sample lines are populated to demonstrate the game -> team -> player workflow.
-// The rest remain clearly marked as awaiting a verified feed rather than fabricated.
-const sample=[
-{player:'Tyrese Maxey',team:'PHI',market:'Points',line:'23.5',pp:'23.5',fd:'23.5',sample:true},
-{player:'Joel Embiid',team:'PHI',market:'Points',line:'21.5',pp:'21.5',fd:'21.5',sample:true},
-{player:'Anthony Black',team:'ORL',market:'Points',line:'13.5',pp:'13.5',fd:'13.5',sample:true},
-{player:'Desmond Bane',team:'ORL',market:'Points',line:'20.5',pp:'20.5',fd:'20.5',sample:true},
-{player:'Jalen Suggs',team:'ORL',market:'Assists',line:'4.5',pp:'4.5',fd:'4.5',sample:true},
-{player:'Wendell Carter Jr.',team:'ORL',market:'Rebounds',line:'8.5',pp:'8.5',fd:'8.5',sample:true},
-{player:'Tyrese Maxey',team:'PHI',market:'Assists',line:'5.5',pp:'5.5',fd:'5.5',sample:true},
-{player:'Joel Embiid',team:'PHI',market:'Rebounds',line:'8.5',pp:'8.5',fd:'8.5',sample:true}
-];
+let schedule=[];
+let allSchedule=[];
+let sample=[];
 let selected=-1,book='PrizePicks',team='ALL',slip=[];
 const $=id=>document.getElementById(id);
-function renderGames(){ $('games').innerHTML=schedule.map((g,i)=>`<button class="game ${selected===i?'active':''}" data-i="${i}"><div class="time">${g[4]}</div><div class="teams"><span>${g[0]}</span><span class="vs">@</span><span>${g[2]}</span></div><small>${g[1]} at ${g[3]}</small></button>`).join('');document.querySelectorAll('.game').forEach(b=>b.onclick=()=>selectGame(+b.dataset.i))}
+function renderGames(){
+  if(!schedule.length){$('games').innerHTML='<div class="empty">No NBA games returned for this date. Try another date, or check the next scheduled refresh.</div>';return}
+  $('games').innerHTML=schedule.map((g,i)=>`<button class="game ${selected===i?'active':''}" data-i="${i}"><div class="time">${g[4]}</div><div class="teams"><span>${g[0]}</span><span class="vs">@</span><span>${g[2]}</span></div><small>${g[1]} at ${g[3]}</small></button>`).join('');
+  document.querySelectorAll('.game').forEach(b=>b.onclick=()=>selectGame(+b.dataset.i));
+}
+function filterSchedule(){
+  const wanted=$('date').value;
+  schedule=allSchedule.filter(g=>g[5]===wanted);
+  selected=-1;
+  $('matchTitle').textContent='Select a game';
+  $('matchSub').textContent='Player statistics from both teams will appear here.';
+  $('propTable').innerHTML='<div class="empty">Choose a matchup to view available player statistics.</div>';
+  renderGames();
+}
 function selectGame(i){selected=i;let g=schedule[i];$('matchTitle').textContent=g[0]+' @ '+g[2];$('matchSub').textContent=g[1]+' vs '+g[3]+' · '+g[4];renderGames();renderProps()}
+function localDateValue(d){const y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),day=String(d.getDate()).padStart(2,'0');return `${y}-${m}-${day}`}
+async function loadNbaSchedule(){
+  try{
+    const response=await fetch('./data/nba_schedule.json?ts='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw new Error('HTTP '+response.status);
+    const payload=await response.json();
+    allSchedule=(payload.games||[]).map(g=>{
+      const away=g.away||{},home=g.home||{};
+      const raw=g.date_time||'';
+      const d=new Date(raw);
+      const date=raw.slice(0,10);
+      const time=Number.isNaN(d.getTime())?'Time TBD':d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'})+' ET';
+      return [away.abbr||'AWAY',away.name||'Away team',home.abbr||'HOME',home.name||'Home team',time,date,g.status||'scheduled'];
+    }).filter(g=>g[5]);
+    $('dataNote').textContent='Official NBA schedule loaded from Big Balls Sports Data. Schedule refreshed '+new Date(payload.updated_at).toLocaleString()+'. Player board currently covers qualified statistical leaders, not every rostered player. No live sportsbook lines are being shown.';
+    if(!$('date').value)$('date').value=localDateValue(new Date());
+    filterSchedule();
+  }catch(err){$('games').innerHTML='<div class="empty">Could not load the NBA schedule. Check that data/nba_schedule.json exists and GitHub Pages has published it. ('+err.message+')</div>';}
+}
 let nbaStats = {};
 const marketKeys = {
   'Points':'points','Rebounds':'rebounds','Assists':'assists',
@@ -82,8 +80,10 @@ async function loadNbaStats(){
     const payload = await response.json();
     nbaStats = {};
     (payload.players||[]).forEach(p=>{nbaStats[p.player.toLowerCase()] = p;});
-    $('dataNote').textContent = 'Historical game logs updated: '+new Date(payload.updated_at).toLocaleString()+
-      '. Recent averages below come from Big Balls Sports Data. Sample prop lines are illustrative; line-specific hit rates wait for verified live sportsbook lines.';
+    const labels=[['Points','points'],['Rebounds','rebounds'],['Assists','assists'],['3-Pointers Made','three_pointers'],['Steals','steals'],['Blocks','blocks'],['Pts + Reb + Ast','pra']];
+    sample=Object.values(nbaStats).flatMap(p=>labels.map(([market])=>({player:p.player,team:p.team_abbr||'',market,line:'—',pp:'—',fd:'—',modelProbability:null})));
+    $('dataNote').textContent = 'Player stats updated: '+new Date(payload.updated_at).toLocaleString()+
+      '. Showing qualified NBA statistical leaders across several categories. Recent averages are historical; sportsbook lines and exact line-based hit rates are not connected on the free plan.';
   }catch(err){
     $('dataNote').textContent = 'Could not load historical stats yet. Check that data/nba_recent_stats.json is published with the GitHub Pages site. ('+err.message+')';
   }
@@ -110,15 +110,15 @@ function recentCell(stats){
   if(!stats?.game_values?.length)return '<span class="muted">No game log</span>';
   return '<span class="muted">'+stats.game_values.slice(0,5).join(' · ')+'</span>';
 }
-function renderProps(){if(selected<0)return;let g=schedule[selected],rows=sample.filter(p=>p.team===g[0]||p.team===g[2]);if(team!=='ALL')rows=rows.filter(p=>p.team===(team==='AWAY'?g[0]:g[2]));let m=$('market').value;if(m!=='ALL')rows=rows.filter(p=>p.market===m);if($('sort').value==='market')rows.sort((a,b)=>a.market.localeCompare(b.market));else if($('sort').value==='probHigh')rows.sort((a,b)=>(b.modelProbability??-1)-(a.modelProbability??-1));else if($('sort').value==='probLow')rows.sort((a,b)=>(a.modelProbability??2)-(b.modelProbability??2));else rows.sort((a,b)=>a.player.localeCompare(b.player));$('propCount').textContent=rows.length+' props';
-if(!rows.length){$('propTable').innerHTML='<div class="empty">No verified prop rows are loaded for this matchup yet.<br><br>The live version will populate the full player pool from both teams as soon as the sportsbook feed is connected. Probability sorting will rank props from highest to lowest (or lowest to highest) once verified game logs and live lines are available.</div>';return}
+function renderProps(){if(selected<0)return;let g=schedule[selected],rows=sample.filter(p=>p.team===g[0]||p.team===g[2]);if(team!=='ALL')rows=rows.filter(p=>p.team===(team==='AWAY'?g[0]:g[2]));let m=$('market').value;if(m!=='ALL')rows=rows.filter(p=>p.market===m);if($('sort').value==='market')rows.sort((a,b)=>a.market.localeCompare(b.market));else rows.sort((a,b)=>a.player.localeCompare(b.player));$('propCount').textContent=rows.length+' player markets';
+if(!rows.length){$('propTable').innerHTML='<div class="empty">No qualified player-stat rows are available for these teams yet. The free leaderboard endpoint supplies qualified statistical leaders; it is not a complete team roster.</div>';return}
 let cols=book==='Both'?'<th>PrizePicks</th><th>FanDuel</th>':'<th>Line</th>';
-$('propTable').innerHTML=`<div class="tablewrap"><table><thead><tr><th>Player / team</th><th>Market</th>${cols}<th>L5 Avg</th><th>L10 Avg</th><th>L20 Avg</th><th>Recent results</th><th>Model probability</th><th>Side</th><th></th></tr></thead><tbody>${rows.map((p,i)=>`<tr><td><span class="player">${p.player}</span><br><span class="team">${p.team}</span></td><td>${p.market}</td>${book==='Both'?`<td class="line">${p.pp}</td><td class="line">${p.fd}</td>`:`<td class="line">${book==='PrizePicks'?p.pp:p.fd}</td>`}<td>${avgCell(statFor(p),'average_l5')}</td><td>${avgCell(statFor(p),'average_l10')}</td><td>${avgCell(statFor(p),'average_l20')}</td><td>${recentCell(statFor(p))}</td><td>${p.modelProbability==null?'<span class="muted">Awaiting stats</span>':Math.round(p.modelProbability*100)+'%'}</td><td><span class="side">More / Over</span><br><span class="side under" style="margin-top:4px">Less / Under</span></td><td><button class="add" data-add="${i}">＋ Add</button></td></tr>`).join('')}</tbody></table></div>`;
-document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{let p=rows[+b.dataset.add];slip.push({...p,book});renderSlip()})}
+$('propTable').innerHTML=`<div class="tablewrap"><table><thead><tr><th>Player / team</th><th>Market</th>${cols}<th>L5 Avg</th><th>L10 Avg</th><th>L20 Avg</th><th>Recent results</th><th>Line status</th></tr></thead><tbody>${rows.map(p=>`<tr><td><span class="player">${p.player}</span><br><span class="team">${p.team}</span></td><td>${p.market}</td>${book==='Both'?'<td class="line">—</td><td class="line">—</td>':'<td class="line">—</td>'}<td>${avgCell(statFor(p),'average_l5')}</td><td>${avgCell(statFor(p),'average_l10')}</td><td>${avgCell(statFor(p),'average_l20')}</td><td>${recentCell(statFor(p))}</td><td><span class="muted">No verified line</span></td></tr>`).join('')}</tbody></table></div>`;
+}
 function renderSlip(){$('slipCount').textContent='('+slip.length+')';$('slipRows').innerHTML=slip.length?slip.map((p,i)=>`<div class="sliprow"><span><b>${p.player}</b> · ${p.team} · ${p.market} ${p.line}<br><span class="muted">${p.book}</span></span><button class="tab" data-remove="${i}">Remove</button></div>`).join(''):'<span class="muted">Add props from the board to build a slip.</span>';document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{slip.splice(+b.dataset.remove,1);renderSlip()})}
 document.querySelectorAll('[data-book]').forEach(b=>b.onclick=()=>{book=b.dataset.book;document.querySelectorAll('[data-book]').forEach(x=>x.classList.toggle('active',x===b));renderProps()});
 document.querySelectorAll('[data-team]').forEach(b=>b.onclick=()=>{team=b.dataset.team;document.querySelectorAll('[data-team]').forEach(x=>x.classList.toggle('active',x===b));renderProps()});
-$('market').onchange=renderProps;$('sort').onchange=renderProps;$('today').onclick=()=>{$('date').value='2026-12-14';selected=-1;$('matchTitle').textContent='Select a game';$('matchSub').textContent='Player props from both teams will appear here.';$('propTable').innerHTML='<div class="empty">Choose a matchup on the left to view its player prop board.</div>';renderGames()};
-$('date').onchange=()=>{if($('date').value!=='2026-12-14'){selected=-1;$('games').innerHTML='<div class="empty">Live schedule for this date will appear when the NBA schedule feed is connected.</div>';$('matchTitle').textContent='No schedule feed connected';$('matchSub').textContent='The prototype currently includes the Dec. 14, 2026 slate.';$('propTable').innerHTML=''}else renderGames()};
-renderGames();selectGame(2);loadNbaStats();
+$('market').onchange=renderProps;$('sort').onchange=renderProps;$('today').onclick=()=>{$('date').value=localDateValue(new Date());filterSchedule()};
+$('date').onchange=filterSchedule;
+loadNbaSchedule();loadNbaStats();
 </script></body></html>
