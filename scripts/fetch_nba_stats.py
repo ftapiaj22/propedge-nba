@@ -117,7 +117,7 @@ def collect_leaders():
     errors = []
     for stat in LEADER_STATS:
         try:
-            payload = get_json("/v1/nba/leaders", {"stat":stat, "limit":100})
+            payload = get_json("/v1/nba/leaders", {"stat":stat, "limit":50})
             leaders = list_rows(payload, ("leaders", "players", "results", "rows"))
             for row in leaders:
                 p = row.get("player") if isinstance(row.get("player"), dict) else row
