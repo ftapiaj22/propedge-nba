@@ -1,0 +1,1407 @@
+{
+  "updated_at": "2026-12-14T18:01:04.358544+00:00",
+  "source": "Big Balls Sports Data",
+  "games": [
+    {
+      "id": "05465332-4c60-4493-9637-6e9533c959c0",
+      "date_time": "2027-03-30",
+      "status": "scheduled",
+      "home": {
+        "name": "Orlando Magic",
+        "abbr": "ORL"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "abbr": "NYK"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "11a4ca01-60a4-46fe-84f0-88a160eadfde",
+      "date_time": "2027-03-30",
+      "status": "scheduled",
+      "home": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "abbr": "HOU"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "02d4167d-2cd6-433d-af0e-36d2f998bc82",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Washington Wizards",
+        "abbr": "WSH"
+      },
+      "away": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "41582a0b-fccf-4712-b3c4-64491fcb0706",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Brooklyn Nets",
+        "abbr": "BKN"
+      },
+      "away": {
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "651a5ee8-91b9-49b0-af5f-87870274af7c",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Atlanta Hawks",
+        "abbr": "ATL"
+      },
+      "away": {
+        "name": "LA Clippers",
+        "abbr": "LAC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "7ff89c59-605d-4d7c-bdf6-1a0d9aca40aa",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "abbr": "MIL"
+      },
+      "away": {
+        "name": "New Orleans Pelicans",
+        "abbr": "NO"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "875a71ed-86ff-49cf-86df-c49443366ab5",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "San Antonio Spurs",
+        "abbr": "SA"
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "abbr": "PHX"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "8cb42fba-8809-4e3e-8f6f-66e5db039422",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN"
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "abbr": "SAC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "b7c5b3de-d798-4c33-8a33-d01e57e9d893",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI"
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "abbr": "GS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "d3b32e80-c689-4c20-9964-ee957406c494",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "abbr": "HOU"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "d690182a-e711-473a-8804-c0796e1795f6",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Detroit Pistons",
+        "abbr": "DET"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "da1fb189-be67-400d-9a42-cc370b60342d",
+      "date_time": "2027-03-31",
+      "status": "scheduled",
+      "home": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "195f66c1-2f05-4ce7-857c-3892f8289134",
+      "date_time": "2027-04-01",
+      "status": "scheduled",
+      "home": {
+        "name": "Indiana Pacers",
+        "abbr": "IND"
+      },
+      "away": {
+        "name": "Orlando Magic",
+        "abbr": "ORL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "20280876-9ffe-4ccc-8b9a-ed65217dd061",
+      "date_time": "2027-04-01",
+      "status": "scheduled",
+      "home": {
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE"
+      },
+      "away": {
+        "name": "Boston Celtics",
+        "abbr": "BOS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "2f85a4ac-6cd0-42f8-b639-6b2355c16fec",
+      "date_time": "2027-04-01",
+      "status": "scheduled",
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "a21ce591-798d-49c9-a319-4f362f7769a2",
+      "date_time": "2027-04-01",
+      "status": "scheduled",
+      "home": {
+        "name": "New York Knicks",
+        "abbr": "NYK"
+      },
+      "away": {
+        "name": "Charlotte Hornets",
+        "abbr": "CHA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "14f20ee0-8b0b-442a-8330-5e078281b6e9",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Houston Rockets",
+        "abbr": "HOU"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "abbr": "MEM"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "3e8c09b8-e242-4a8f-b1c9-482779fecf6e",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "abbr": "MIL"
+      },
+      "away": {
+        "name": "Charlotte Hornets",
+        "abbr": "CHA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "6fac698a-f847-400a-a1c1-0dfd5c652536",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "LA Clippers",
+        "abbr": "LAC"
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "abbr": "SA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "753f9268-5106-4b09-9feb-1957c2836695",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Washington Wizards",
+        "abbr": "WSH"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "844e884e-7350-4337-aa88-d3868e255911",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Brooklyn Nets",
+        "abbr": "BKN"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "abbr": "NYK"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "8e0546ea-6196-4bf7-8130-6357531d689a",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Boston Celtics",
+        "abbr": "BOS"
+      },
+      "away": {
+        "name": "Miami Heat",
+        "abbr": "MIA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "a6d7c30a-50db-4cbe-afd9-3259353bddf0",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR"
+      },
+      "away": {
+        "name": "Atlanta Hawks",
+        "abbr": "ATL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "c072fd74-4291-4a93-9b3e-150ff004576c",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Phoenix Suns",
+        "abbr": "PHX"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "c8569094-ea47-40fa-9e91-be137b24f30e",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR"
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "abbr": "UTAH"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "cc6784e6-0826-4896-abbd-ad808203d524",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN"
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "abbr": "GS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "dc59feb6-ec7d-4922-a785-99eccea15621",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "abbr": "DET"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "eb46f88c-ff85-40fd-88c9-08fa15d378e0",
+      "date_time": "2027-04-02",
+      "status": "scheduled",
+      "home": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL"
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "abbr": "SAC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "1c967018-624d-47b9-b7ca-cb7f9b2a42dc",
+      "date_time": "2027-04-03",
+      "status": "scheduled",
+      "home": {
+        "name": "Orlando Magic",
+        "abbr": "ORL"
+      },
+      "away": {
+        "name": "Washington Wizards",
+        "abbr": "WSH"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "cf49a2cd-b3c6-40b9-8f27-4c97864649a2",
+      "date_time": "2027-04-03",
+      "status": "scheduled",
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC"
+      },
+      "away": {
+        "name": "New Orleans Pelicans",
+        "abbr": "NO"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "084d0db0-fb6c-462e-a5d6-ded7d71bb91d",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Utah Jazz",
+        "abbr": "UTAH"
+      },
+      "away": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "26d45cce-c00e-4abc-a220-96c78a2efc2f",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "LA Clippers",
+        "abbr": "LAC"
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "abbr": "PHX"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "3279418a-96d6-4a19-82b5-05fea2cc078d",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "abbr": "MIL"
+      },
+      "away": {
+        "name": "Brooklyn Nets",
+        "abbr": "BKN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "3d345b0c-d54c-4321-bc3c-9cb6e96caa7a",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "New York Knicks",
+        "abbr": "NYK"
+      },
+      "away": {
+        "name": "Boston Celtics",
+        "abbr": "BOS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "43330ba8-26f4-4a5a-b0ca-4d5357e1f936",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE"
+      },
+      "away": {
+        "name": "Charlotte Hornets",
+        "abbr": "CHA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "7507b78b-c5ae-4581-90f4-f4be63af6c18",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Houston Rockets",
+        "abbr": "HOU"
+      },
+      "away": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "80780e21-ce7c-4482-a985-ddab444adf93",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR"
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "abbr": "IND"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "821d79c3-5f3e-4ed2-9149-f8eaed841626",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL"
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "878ae970-dc75-4922-ae3e-01aff7301364",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL"
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "abbr": "SA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "d17470ec-98b9-4753-8650-8611a184f319",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Detroit Pistons",
+        "abbr": "DET"
+      },
+      "away": {
+        "name": "Miami Heat",
+        "abbr": "MIA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "d6b0142d-e078-4a0c-a898-36f243179796",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI"
+      },
+      "away": {
+        "name": "Atlanta Hawks",
+        "abbr": "ATL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "e0a2a9f3-f3c8-448b-a170-bac6d11d65c0",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Sacramento Kings",
+        "abbr": "SAC"
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "abbr": "GS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "ebcd20c7-4ae5-47a8-b333-66d83e095d21",
+      "date_time": "2027-04-04",
+      "status": "scheduled",
+      "home": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "abbr": "MEM"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "7d0a9e43-f2fc-4048-b19b-3d3f053e43c7",
+      "date_time": "2027-04-05",
+      "status": "scheduled",
+      "home": {
+        "name": "New Orleans Pelicans",
+        "abbr": "NO"
+      },
+      "away": {
+        "name": "Washington Wizards",
+        "abbr": "WSH"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "8fbff1af-ccc7-4fe7-b565-6dad9d4a3ec6",
+      "date_time": "2027-04-05",
+      "status": "scheduled",
+      "home": {
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE"
+      },
+      "away": {
+        "name": "Brooklyn Nets",
+        "abbr": "BKN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "fc0f4951-d91b-4c3f-a096-9ac0581bb877",
+      "date_time": "2027-04-05",
+      "status": "scheduled",
+      "home": {
+        "name": "Orlando Magic",
+        "abbr": "ORL"
+      },
+      "away": {
+        "name": "Miami Heat",
+        "abbr": "MIA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "1fc1f944-29d8-4f7e-85cf-b3efc8198b03",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "San Antonio Spurs",
+        "abbr": "SA"
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "abbr": "SAC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "29a40a25-2ede-4902-bc47-6e027b63b7f5",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "2e073671-adcb-4b46-8714-18ba72235973",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Memphis Grizzlies",
+        "abbr": "MEM"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "abbr": "DET"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "79efaa01-bdb9-4d5c-b9fe-74540744478e",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "LA Clippers",
+        "abbr": "LAC"
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "86b7dd72-0d97-47bd-9aa5-127e298c3df3",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "cbbebc56-cee0-4f22-9125-e8f09cd7a970",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Charlotte Hornets",
+        "abbr": "CHA"
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "abbr": "IND"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "ce0414c3-be6e-4802-acd8-65fb9e936436",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Golden State Warriors",
+        "abbr": "GS"
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "abbr": "PHX"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "dc6142aa-6c25-41f0-8f05-2a961a251901",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN"
+      },
+      "away": {
+        "name": "New Orleans Pelicans",
+        "abbr": "NO"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "e9fc17ef-de40-4083-a5b8-fc9a1c51419a",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Atlanta Hawks",
+        "abbr": "ATL"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "abbr": "NYK"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "ec483fb3-0522-418c-a7a9-5af22718d85c",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Utah Jazz",
+        "abbr": "UTAH"
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "f9313718-c360-43c1-8e9c-3b372cd8da46",
+      "date_time": "2027-04-06",
+      "status": "scheduled",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "abbr": "MIL"
+      },
+      "away": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "242c1ab7-8e5f-4a62-9f4f-0d8952a02557",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "Memphis Grizzlies",
+        "abbr": "MEM"
+      },
+      "away": {
+        "name": "Washington Wizards",
+        "abbr": "WSH"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "3828b5d0-9c0b-4663-8b12-4a6c371c0f1f",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "Detroit Pistons",
+        "abbr": "DET"
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "abbr": "IND"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "417d8c48-7ae8-4c0a-9255-d48fc3ea87c3",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL"
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "4fab6343-122e-4a26-b265-689e6ca8e567",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI"
+      },
+      "away": {
+        "name": "Charlotte Hornets",
+        "abbr": "CHA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "78a3f4ca-f29e-42f2-b5a9-a4173851c765",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "Orlando Magic",
+        "abbr": "ORL"
+      },
+      "away": {
+        "name": "Boston Celtics",
+        "abbr": "BOS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "93248491-29a7-4c70-b7ca-ae0c7298fbd1",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "San Antonio Spurs",
+        "abbr": "SA"
+      },
+      "away": {
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "9a240c1b-991a-4111-8f04-e1d09e2cec36",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR"
+      },
+      "away": {
+        "name": "Brooklyn Nets",
+        "abbr": "BKN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "b0e423c4-08ca-48f2-9ba2-8c8980137469",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "Houston Rockets",
+        "abbr": "HOU"
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "abbr": "SAC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "d669b6d7-4ada-4501-b456-ed98a9812d4a",
+      "date_time": "2027-04-07",
+      "status": "scheduled",
+      "home": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "1a044cb4-30f4-4bde-8b9c-11a24a05e9c2",
+      "date_time": "2027-04-08",
+      "status": "scheduled",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "abbr": "MIL"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "abbr": "NYK"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "35a4fec2-5145-4cde-89c6-187bf313beeb",
+      "date_time": "2027-04-08",
+      "status": "scheduled",
+      "home": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN"
+      },
+      "away": {
+        "name": "LA Clippers",
+        "abbr": "LAC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "75498cfe-80e2-41a4-b40f-f1975be1bce8",
+      "date_time": "2027-04-08",
+      "status": "scheduled",
+      "home": {
+        "name": "Utah Jazz",
+        "abbr": "UTAH"
+      },
+      "away": {
+        "name": "New Orleans Pelicans",
+        "abbr": "NO"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "85c3c349-f791-494d-9390-cfa512110104",
+      "date_time": "2027-04-08",
+      "status": "scheduled",
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC"
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "abbr": "GS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "af16c4cb-8902-4339-8eb0-257991e67a9d",
+      "date_time": "2027-04-08",
+      "status": "scheduled",
+      "home": {
+        "name": "Miami Heat",
+        "abbr": "MIA"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "02110fff-465c-4b0d-8d3b-1a6c5bc96033",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Indiana Pacers",
+        "abbr": "IND"
+      },
+      "away": {
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "072379da-3fac-4b89-abc8-b6dc8fd68c45",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Orlando Magic",
+        "abbr": "ORL"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "0c5387f2-3a28-4381-b7f0-c8cc08bb40cf",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC"
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "abbr": "GS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "3913ebad-c8be-4b04-bd18-4ba1258290b0",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Phoenix Suns",
+        "abbr": "PHX"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "abbr": "MEM"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "62de62d5-a8ba-4d6e-b4cd-c08bc775ec61",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Miami Heat",
+        "abbr": "MIA"
+      },
+      "away": {
+        "name": "Washington Wizards",
+        "abbr": "WSH"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "7852a21f-1373-4229-b2b9-45c91cf3d037",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "New York Knicks",
+        "abbr": "NYK"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "abbr": "DET"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "7c43a2b2-4559-4e91-bb47-6f9f6e686966",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Atlanta Hawks",
+        "abbr": "ATL"
+      },
+      "away": {
+        "name": "Boston Celtics",
+        "abbr": "BOS"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "98055128-c07a-44ca-aa43-d368980d2cd0",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "San Antonio Spurs",
+        "abbr": "SA"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "9f293037-a5e6-4f19-8d09-f855cd8fa946",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Houston Rockets",
+        "abbr": "HOU"
+      },
+      "away": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "c4a2b869-3eb2-4f7b-93fd-ab3dbbeb0b18",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL"
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "c926edb1-dc35-4e84-a2a6-7bedd915b24c",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Charlotte Hornets",
+        "abbr": "CHA"
+      },
+      "away": {
+        "name": "Brooklyn Nets",
+        "abbr": "BKN"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "f96bdc0d-bc72-46c0-a11d-1493678b0804",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Utah Jazz",
+        "abbr": "UTAH"
+      },
+      "away": {
+        "name": "LA Clippers",
+        "abbr": "LAC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "fa582c50-5733-4019-9618-28a01dbeb9b9",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Sacramento Kings",
+        "abbr": "SAC"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "fee73772-bf51-4978-be51-ac1bbf443d09",
+      "date_time": "2027-04-09",
+      "status": "scheduled",
+      "home": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI"
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "abbr": "MIL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "07df31a1-ccfc-497b-a25d-06d3e154ce78",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Denver Nuggets",
+        "abbr": "DEN"
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "abbr": "OKC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "37040b12-3f4e-41da-a545-7cba63f776aa",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "LA Clippers",
+        "abbr": "LAC"
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "abbr": "SAC"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "385e58b7-371f-441b-90ef-74898c99a05d",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Minnesota Timberwolves",
+        "abbr": "MIN"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "abbr": "HOU"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "3cf2e878-7ee4-4c2d-97a2-4d718acba330",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "abbr": "LAL"
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "abbr": "PHX"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "403697d7-4908-4aa7-a607-06968032ce96",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE"
+      },
+      "away": {
+        "name": "Atlanta Hawks",
+        "abbr": "ATL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "43f49b4e-d135-4e1a-94f5-c3a62da8a2ec",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Golden State Warriors",
+        "abbr": "GS"
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "abbr": "UTAH"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "54f07f75-52f6-4454-9287-d11300de5e3c",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Washington Wizards",
+        "abbr": "WSH"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "abbr": "DET"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "5ebf5d44-79d0-4907-9af0-f9f07fb0750b",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Brooklyn Nets",
+        "abbr": "BKN"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "abbr": "TOR"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "72721903-a96b-4452-a383-e287eaa38b36",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "New York Knicks",
+        "abbr": "NYK"
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "abbr": "IND"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "743e82d6-b2b7-43eb-bc95-b92d93d89a02",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI"
+      },
+      "away": {
+        "name": "Charlotte Hornets",
+        "abbr": "CHA"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "7cc10ccd-9005-4048-8833-f1daeba6fb59",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "New Orleans Pelicans",
+        "abbr": "NO"
+      },
+      "away": {
+        "name": "Chicago Bulls",
+        "abbr": "CHI"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "c6043b2a-5b82-4f8c-b286-ed870609688e",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "San Antonio Spurs",
+        "abbr": "SA"
+      },
+      "away": {
+        "name": "Portland Trail Blazers",
+        "abbr": "POR"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "c9c23ebb-7e31-4571-8add-ac62792636d9",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Boston Celtics",
+        "abbr": "BOS"
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "abbr": "MIL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "d5a746c6-bc8b-422e-96fb-d28a4a8d91e7",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Miami Heat",
+        "abbr": "MIA"
+      },
+      "away": {
+        "name": "Orlando Magic",
+        "abbr": "ORL"
+      },
+      "league": "NBA"
+    },
+    {
+      "id": "ee3b8ec6-19b1-4778-b1c5-e36ef21b23bb",
+      "date_time": "2027-04-11",
+      "status": "scheduled",
+      "home": {
+        "name": "Dallas Mavericks",
+        "abbr": "DAL"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "abbr": "MEM"
+      },
+      "league": "NBA"
+    }
+  ],
+  "note": "Official NBA match-list response. The website filters by the selected date; status and time are displayed only when supplied by the API."
+}
