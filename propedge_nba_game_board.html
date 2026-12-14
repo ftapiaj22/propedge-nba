@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1422"><title>PropEdge NBA — Game Board</title>
+<style>
+:root{--bg:#0a1220;--panel:#111e30;--panel2:#182941;--line:#2a3e58;--txt:#eef4ff;--muted:#9db0c9;--green:#5bdda7;--blue:#80baff;--amber:#f4c66d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1d3450,#0a1220 55%);color:var(--txt);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:20px 15px 50px}.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#173e3a;color:var(--green);font-size:23px}.brand h1{font-size:21px;margin:0}.sub{font-size:11px;color:var(--muted);letter-spacing:.12em}.tag{font-size:11px;color:var(--green);border:1px solid #326452;padding:5px 9px;border-radius:99px}
+.intro{padding:20px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(120deg,#172a40,#101b2b);margin-bottom:17px}.intro h2{margin:0 0 5px;font-size:23px}.intro p{margin:0;color:var(--muted);max-width:750px}
+.layout{display:grid;grid-template-columns:340px minmax(0,1fr);gap:15px}.panel{background:#111e30ed;border:1px solid var(--line);border-radius:17px;padding:15px;min-width:0}.panel h3{font-size:16px;margin:0 0 12px}.datebar{display:flex;gap:8px;align-items:center;margin-bottom:12px}.datebar input,.filters select{background:#0b1727;color:var(--txt);border:1px solid #344b68;border-radius:9px;padding:9px;font:inherit}.datebar input{flex:1;min-width:0}.game-list{display:flex;flex-direction:column;gap:8px;max-height:680px;overflow:auto}.game{width:100%;text-align:left;background:#0d1929;border:1px solid #2b405a;border-radius:12px;padding:11px;color:var(--txt);cursor:pointer}.game.active{border-color:var(--green);background:#14302f}.game .time{color:var(--muted);font-size:11px}.teams{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;margin:4px 0}.vs{color:#7890ad;font-size:11px}.game small{color:var(--muted);font-size:11px}
+.board-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}.match-title{font-size:20px;font-weight:800}.match-sub{color:var(--muted);font-size:12px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.filters select{font-size:12px;padding:8px}.booktabs,.teamtabs{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.tab{background:#1a2b42;color:#cbd9eb;border:1px solid #344b68;border-radius:9px;padding:8px 11px;font-size:12px;cursor:pointer}.tab.active{background:#1b493f;color:#b9ffe0;border-color:#4ba987}.teamtabs .tab.active{background:#263e60;color:white;border-color:#6e9ed4}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:570px}th,td{text-align:left;padding:10px 9px;border-bottom:1px solid #263950;font-size:12px}th{color:#a9bbd2;background:#15243a;font-weight:650}td{color:#e8f0fb}tr:last-child td{border-bottom:0}.player{font-weight:750}.team{color:var(--muted);font-size:11px}.line{font-weight:800}.side{display:inline-block;padding:4px 7px;border-radius:7px;background:#183d35;color:var(--green);font-size:11px}.side.under{background:#3d2935;color:#ffadb8}.add{background:#243c58;color:#eaf3ff;border:1px solid #3b5879;border-radius:7px;padding:6px 8px;font-size:11px;cursor:pointer}
+.empty{padding:28px 15px;text-align:center;color:var(--muted)}.note{margin-top:13px;padding:11px;border-radius:11px;background:#19283c;border:1px solid #31465f;color:#c2d0e2;font-size:11px}.slip{margin-top:15px}.sliprow{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #2b4058;font-size:12px}.muted{color:var(--muted)}button{font-family:inherit}.foot{margin-top:16px;color:var(--muted);font-size:11px}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.game-list{max-height:330px;display:grid;grid-template-columns:1fr 1fr}.panel{padding:13px}}@media(max-width:480px){.game-list{grid-template-columns:1fr}.intro h2{font-size:20px}.wrap{padding:15px 11px 36px}}
+</style></head><body><main class="wrap">
+<header class="head"><div class="brand"><div class="logo">⌁</div><div><h1>PropEdge <span style="color:var(--green)">NBA</span></h1><div class="sub">GAME-FIRST PROP SCANNER</div></div></div><span class="tag">MVP PROTOTYPE</span></header>
+<section class="intro"><h2>Start with the game. Find the props.</h2><p>Choose a matchup from the nightly slate. The board is organized by both teams, then player and stat category — no need to search for player names first.</p></section>
+<div class="layout">
+<aside class="panel"><h3>Tonight's NBA games</h3><div class="datebar"><input id="date" type="date" value="2026-12-14"><button class="tab" id="today">Tonight</button></div><div class="game-list" id="games">
+<button class="game" type="button"><div class="time">7:00 PM ET</div><div class="teams"><span>TOR</span><span class="vs">@</span><span>CHA</span></div><small>Toronto Raptors at Charlotte Hornets</small></button>
+<button class="game" type="button"><div class="time">7:00 PM ET</div><div class="teams"><span>BKN</span><span class="vs">@</span><span>DET</span></div><small>Brooklyn Nets at Detroit Pistons</small></button>
+<button class="game active" type="button"><div class="time">7:00 PM ET</div><div class="teams"><span>PHI</span><span class="vs">@</span><span>ORL</span></div><small>Philadelphia 76ers at Orlando Magic</small></button>
+<button class="game" type="button"><div class="time">7:30 PM ET</div><div class="teams"><span>WAS</span><span class="vs">@</span><span>BOS</span></div><small>Washington Wizards at Boston Celtics</small></button>
+<button class="game" type="button"><div class="time">8:00 PM ET</div><div class="teams"><span>MIA</span><span class="vs">@</span><span>CHI</span></div><small>Miami Heat at Chicago Bulls</small></button>
+<button class="game" type="button"><div class="time">8:00 PM ET</div><div class="teams"><span>MIL</span><span class="vs">@</span><span>DAL</span></div><small>Milwaukee Bucks at Dallas Mavericks</small></button>
+<button class="game" type="button"><div class="time">8:00 PM ET</div><div class="teams"><span>GSW</span><span class="vs">@</span><span>MEM</span></div><small>Golden State Warriors at Memphis Grizzlies</small></button>
+<button class="game" type="button"><div class="time">8:30 PM ET</div><div class="teams"><span>NYK</span><span class="vs">@</span><span>HOU</span></div><small>New York Knicks at Houston Rockets</small></button>
+<button class="game" type="button"><div class="time">9:00 PM ET</div><div class="teams"><span>ATL</span><span class="vs">@</span><span>PHX</span></div><small>Atlanta Hawks at Phoenix Suns</small></button>
+<button class="game" type="button"><div class="time">9:00 PM ET</div><div class="teams"><span>MIN</span><span class="vs">@</span><span>UTA</span></div><small>Minnesota Timberwolves at Utah Jazz</small></button>
+<button class="game" type="button"><div class="time">10:00 PM ET</div><div class="teams"><span>NOP</span><span class="vs">@</span><span>LAL</span></div><small>New Orleans Pelicans at Los Angeles Lakers</small></button>
+</div><div class="note">Demo slate for Monday, Dec. 14, 2026 (Eastern tip times), not a verified live schedule. This static list remains visible even in file previews that do not run JavaScript; interactive selection requires opening in a browser that runs scripts.</div></aside>
+<section class="panel"><div class="board-head"><div><div class="match-title" id="matchTitle">Select a game</div><div class="match-sub" id="matchSub">Player props from both teams will appear here.</div></div><span class="tag" id="propCount">0 props</span></div>
+<div class="booktabs"><button class="tab active" data-book="PrizePicks">PrizePicks</button><button class="tab" data-book="FanDuel">FanDuel</button><button class="tab" data-book="Both">Compare both</button></div>
+<div class="teamtabs" id="teamTabs"><button class="tab active" data-team="ALL">Both teams</button><button class="tab" data-team="AWAY">Away team</button><button class="tab" data-team="HOME">Home team</button></div>
+<div class="filters"><select id="market"><option value="ALL">All prop types</option><option>Points</option><option>Rebounds</option><option>Assists</option><option>3-Pointers Made</option><option>Pts + Reb + Ast</option><option>Steals</option><option>Blocks</option></select><select id="sort"><option value="probHigh">Highest probability</option><option value="probLow">Lowest probability</option><option value="player">Sort: Player</option><option value="market">Sort: Prop type</option></select></div>
+<div id="propTable"><div class="empty">Choose a matchup on the left to view its player prop board.</div></div>
+<div class="note" id="dataNote">Lines are illustrative sample entries for the prototype. Probability sorting is prepared but estimates are intentionally blank until verified game logs and current lines are connected. Before launch, the board needs a licensed/current feed for PrizePicks and FanDuel, plus verified player availability. No sample line should be treated as a live offer.</div>
+<div class="slip"><h3>My slip <span class="muted" id="slipCount">(0)</span></h3><div id="slipRows" class="muted">Add props from the board to build a slip.</div></div>
+</section></div>
+<div class="foot">PropEdge NBA · Research only, not betting advice. Historical hit rates and model estimates will be shown only when backed by verified game logs and current lines.</div>
+</main>
+<script>
+const schedule=[
+['TOR','Toronto Raptors','CHA','Charlotte Hornets','7:00 PM ET'],
+['BKN','Brooklyn Nets','DET','Detroit Pistons','7:00 PM ET'],
+['PHI','Philadelphia 76ers','ORL','Orlando Magic','7:00 PM ET'],
+['WAS','Washington Wizards','BOS','Boston Celtics','7:30 PM ET'],
+['MIA','Miami Heat','CHI','Chicago Bulls','8:00 PM ET'],
+['MIL','Milwaukee Bucks','DAL','Dallas Mavericks','8:00 PM ET'],
+['GSW','Golden State Warriors','MEM','Memphis Grizzlies','8:00 PM ET'],
+['NYK','New York Knicks','HOU','Houston Rockets','8:30 PM ET'],
+['ATL','Atlanta Hawks','PHX','Phoenix Suns','9:00 PM ET'],
+['MIN','Minnesota Timberwolves','UTA','Utah Jazz','9:00 PM ET'],
+['NOP','New Orleans Pelicans','LAL','Los Angeles Lakers','10:00 PM ET']
+];
+// A few sample lines are populated to demonstrate the game -> team -> player workflow.
+// The rest remain clearly marked as awaiting a verified feed rather than fabricated.
+const sample=[
+{player:'Tyrese Maxey',team:'PHI',market:'Points',line:'23.5',pp:'23.5',fd:'23.5',sample:true},
+{player:'Joel Embiid',team:'PHI',market:'Points',line:'21.5',pp:'21.5',fd:'21.5',sample:true},
+{player:'Anthony Black',team:'ORL',market:'Points',line:'13.5',pp:'13.5',fd:'13.5',sample:true},
+{player:'Desmond Bane',team:'ORL',market:'Points',line:'20.5',pp:'20.5',fd:'20.5',sample:true},
+{player:'Jalen Suggs',team:'ORL',market:'Assists',line:'4.5',pp:'4.5',fd:'4.5',sample:true},
+{player:'Wendell Carter Jr.',team:'ORL',market:'Rebounds',line:'8.5',pp:'8.5',fd:'8.5',sample:true},
+{player:'Tyrese Maxey',team:'PHI',market:'Assists',line:'5.5',pp:'5.5',fd:'5.5',sample:true},
+{player:'Joel Embiid',team:'PHI',market:'Rebounds',line:'8.5',pp:'8.5',fd:'8.5',sample:true}
+];
+let selected=-1,book='PrizePicks',team='ALL',slip=[];
+const $=id=>document.getElementById(id);
+function renderGames(){ $('games').innerHTML=schedule.map((g,i)=>`<button class="game ${selected===i?'active':''}" data-i="${i}"><div class="time">${g[4]}</div><div class="teams"><span>${g[0]}</span><span class="vs">@</span><span>${g[2]}</span></div><small>${g[1]} at ${g[3]}</small></button>`).join('');document.querySelectorAll('.game').forEach(b=>b.onclick=()=>selectGame(+b.dataset.i))}
+function selectGame(i){selected=i;let g=schedule[i];$('matchTitle').textContent=g[0]+' @ '+g[2];$('matchSub').textContent=g[1]+' vs '+g[3]+' · '+g[4];renderGames();renderProps()}
+function renderProps(){if(selected<0)return;let g=schedule[selected],rows=sample.filter(p=>p.team===g[0]||p.team===g[2]);if(team!=='ALL')rows=rows.filter(p=>p.team===(team==='AWAY'?g[0]:g[2]));let m=$('market').value;if(m!=='ALL')rows=rows.filter(p=>p.market===m);if($('sort').value==='market')rows.sort((a,b)=>a.market.localeCompare(b.market));else if($('sort').value==='probHigh')rows.sort((a,b)=>(b.modelProbability??-1)-(a.modelProbability??-1));else if($('sort').value==='probLow')rows.sort((a,b)=>(a.modelProbability??2)-(b.modelProbability??2));else rows.sort((a,b)=>a.player.localeCompare(b.player));$('propCount').textContent=rows.length+' props';
+if(!rows.length){$('propTable').innerHTML='<div class="empty">No verified prop rows are loaded for this matchup yet.<br><br>The live version will populate the full player pool from both teams as soon as the sportsbook feed is connected. Probability sorting will rank props from highest to lowest (or lowest to highest) once verified game logs and live lines are available.</div>';return}
+let cols=book==='Both'?'<th>PrizePicks</th><th>FanDuel</th>':'<th>Line</th>';
+$('propTable').innerHTML=`<div class="tablewrap"><table><thead><tr><th>Player / team</th><th>Market</th>${cols}<th>Model probability</th><th>Side</th><th></th></tr></thead><tbody>${rows.map((p,i)=>`<tr><td><span class="player">${p.player}</span><br><span class="team">${p.team}</span></td><td>${p.market}</td>${book==='Both'?`<td class="line">${p.pp}</td><td class="line">${p.fd}</td>`:`<td class="line">${book==='PrizePicks'?p.pp:p.fd}</td>`}<td>${p.modelProbability==null?'<span class="muted">Awaiting stats</span>':Math.round(p.modelProbability*100)+'%'}</td><td><span class="side">More / Over</span><br><span class="side under" style="margin-top:4px">Less / Under</span></td><td><button class="add" data-add="${i}">＋ Add</button></td></tr>`).join('')}</tbody></table></div>`;
+document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{let p=rows[+b.dataset.add];slip.push({...p,book});renderSlip()})}
+function renderSlip(){$('slipCount').textContent='('+slip.length+')';$('slipRows').innerHTML=slip.length?slip.map((p,i)=>`<div class="sliprow"><span><b>${p.player}</b> · ${p.team} · ${p.market} ${p.line}<br><span class="muted">${p.book}</span></span><button class="tab" data-remove="${i}">Remove</button></div>`).join(''):'<span class="muted">Add props from the board to build a slip.</span>';document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{slip.splice(+b.dataset.remove,1);renderSlip()})}
+document.querySelectorAll('[data-book]').forEach(b=>b.onclick=()=>{book=b.dataset.book;document.querySelectorAll('[data-book]').forEach(x=>x.classList.toggle('active',x===b));renderProps()});
+document.querySelectorAll('[data-team]').forEach(b=>b.onclick=()=>{team=b.dataset.team;document.querySelectorAll('[data-team]').forEach(x=>x.classList.toggle('active',x===b));renderProps()});
+$('market').onchange=renderProps;$('sort').onchange=renderProps;$('today').onclick=()=>{$('date').value='2026-12-14';selected=-1;$('matchTitle').textContent='Select a game';$('matchSub').textContent='Player props from both teams will appear here.';$('propTable').innerHTML='<div class="empty">Choose a matchup on the left to view its player prop board.</div>';renderGames()};
+$('date').onchange=()=>{if($('date').value!=='2026-12-14'){selected=-1;$('games').innerHTML='<div class="empty">Live schedule for this date will appear when the NBA schedule feed is connected.</div>';$('matchTitle').textContent='No schedule feed connected';$('matchSub').textContent='The prototype currently includes the Dec. 14, 2026 slate.';$('propTable').innerHTML=''}else renderGames()};
+renderGames();selectGame(2);
+</script></body></html>
