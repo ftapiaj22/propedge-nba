@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:26:10.541277+00:00",
+  "updated_at": "2026-12-16T07:12:47.594289+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16105,7 +16105,7 @@
     {
       "id": "4b7b81df-e575-497c-9696-3f4cb92c8229",
       "date_time": "2026-12-16T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Cleveland Cavaliers",
         "abbr": "CLE"
@@ -16119,7 +16119,7 @@
     {
       "id": "e05f125b-c9eb-429d-a8bb-c3554085e895",
       "date_time": "2026-12-16T04:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Portland Trail Blazers",
         "abbr": "POR"
