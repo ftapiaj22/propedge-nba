@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:56:44.990099+00:00",
+  "updated_at": "2026-12-17T01:13:34.684560+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16133,7 +16133,7 @@
     {
       "id": "50142622-acaa-450e-b35e-6d70b9150569",
       "date_time": "2026-12-17T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Orlando Magic",
         "abbr": "ORL"
@@ -16147,7 +16147,7 @@
     {
       "id": "69c424c4-bdf6-410d-964c-ed0fb8786e89",
       "date_time": "2026-12-17T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Indiana Pacers",
         "abbr": "IND"
@@ -16161,7 +16161,7 @@
     {
       "id": "7aeac4c7-220a-4385-94ca-53ea91ad47ff",
       "date_time": "2026-12-17T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Boston Celtics",
         "abbr": "BOS"
@@ -16175,7 +16175,7 @@
     {
       "id": "e0b19dbd-43e5-485d-b698-f8effc064ded",
       "date_time": "2026-12-17T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Charlotte Hornets",
         "abbr": "CHA"
@@ -16189,7 +16189,7 @@
     {
       "id": "e8852c12-cd66-42dc-a0e2-cbde3c37e333",
       "date_time": "2026-12-17T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Detroit Pistons",
         "abbr": "DET"
@@ -16203,7 +16203,7 @@
     {
       "id": "579d88a5-58ee-4a82-9eb2-5b3e8cac1da4",
       "date_time": "2026-12-17T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Toronto Raptors",
         "abbr": "TOR"
@@ -16217,7 +16217,7 @@
     {
       "id": "5bb7b7ca-e2d1-4690-b5c2-7966d5312e55",
       "date_time": "2026-12-17T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Brooklyn Nets",
         "abbr": "BKN"
@@ -16231,7 +16231,7 @@
     {
       "id": "4f10e0b5-d06e-4e9d-8512-5fa3a8b9b82f",
       "date_time": "2026-12-17T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Oklahoma City Thunder",
         "abbr": "OKC"
@@ -16245,7 +16245,7 @@
     {
       "id": "57cde170-0d5a-4a7e-831f-e969234c0caf",
       "date_time": "2026-12-17T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Chicago Bulls",
         "abbr": "CHI"
@@ -16259,7 +16259,7 @@
     {
       "id": "5b26de96-b4a8-4be2-be31-76e5486d07a4",
       "date_time": "2026-12-17T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "New Orleans Pelicans",
         "abbr": "NO"
@@ -16273,7 +16273,7 @@
     {
       "id": "98d362d8-d7c7-4a4e-ad87-6b0f517bdb57",
       "date_time": "2026-12-17T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Memphis Grizzlies",
         "abbr": "MEM"
