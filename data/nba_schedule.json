@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:10:57.856274+00:00",
+  "updated_at": "2026-12-18T07:17:24.447092+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16315,7 +16315,7 @@
     {
       "id": "328a4b43-7559-4a51-8c74-6028ca1f7179",
       "date_time": "2026-12-18T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Indiana Pacers",
         "abbr": "IND"
@@ -16329,7 +16329,7 @@
     {
       "id": "c217861c-0450-43bb-a3b4-0ee6ffd5b8ea",
       "date_time": "2026-12-18T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Philadelphia 76ers",
         "abbr": "PHI"
@@ -16343,7 +16343,7 @@
     {
       "id": "4cc8e5dd-5594-41a0-9ceb-6576e351ef0a",
       "date_time": "2026-12-18T02:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Denver Nuggets",
         "abbr": "DEN"
