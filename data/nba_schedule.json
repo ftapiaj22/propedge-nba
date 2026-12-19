@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:59:11.405039+00:00",
+  "updated_at": "2026-12-19T01:10:48.071287+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16000,7 +16000,7 @@
       },
       "away": {
         "name": "Washington Wizards",
-        "abbr": "WSH"
+        "abbr": "WAS"
       },
       "league": "nba"
     },
@@ -16028,7 +16028,7 @@
       },
       "away": {
         "name": "Golden State Warriors",
-        "abbr": "GS"
+        "abbr": "GSW"
       },
       "league": "nba"
     },
@@ -16066,7 +16066,7 @@
       "status": "finished",
       "home": {
         "name": "Utah Jazz",
-        "abbr": "UTAH"
+        "abbr": "UTA"
       },
       "away": {
         "name": "Minnesota Timberwolves",
@@ -16098,7 +16098,7 @@
       },
       "away": {
         "name": "New Orleans Pelicans",
-        "abbr": "NO"
+        "abbr": "NOP"
       },
       "league": "nba"
     },
@@ -16112,7 +16112,7 @@
       },
       "away": {
         "name": "San Antonio Spurs",
-        "abbr": "SA"
+        "abbr": "SAS"
       },
       "league": "nba"
     },
@@ -16154,7 +16154,7 @@
       },
       "away": {
         "name": "Golden State Warriors",
-        "abbr": "GS"
+        "abbr": "GSW"
       },
       "league": "nba"
     },
@@ -16210,7 +16210,7 @@
       },
       "away": {
         "name": "San Antonio Spurs",
-        "abbr": "SA"
+        "abbr": "SAS"
       },
       "league": "nba"
     },
@@ -16252,7 +16252,7 @@
       },
       "away": {
         "name": "Utah Jazz",
-        "abbr": "UTAH"
+        "abbr": "UTA"
       },
       "league": "nba"
     },
@@ -16262,7 +16262,7 @@
       "status": "finished",
       "home": {
         "name": "New Orleans Pelicans",
-        "abbr": "NO"
+        "abbr": "NOP"
       },
       "away": {
         "name": "New York Knicks",
@@ -16357,7 +16357,7 @@
     {
       "id": "204a4870-3f2e-4247-bb4d-e09f94648f59",
       "date_time": "2026-12-19T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Toronto Raptors",
         "abbr": "TOR"
@@ -16371,7 +16371,7 @@
     {
       "id": "b281824f-dc7b-4ae1-836d-9152c170fe93",
       "date_time": "2026-12-19T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Washington Wizards",
         "abbr": "WSH"
@@ -16385,7 +16385,7 @@
     {
       "id": "e00f9e5a-2854-4e77-8dc6-24cbe6240aac",
       "date_time": "2026-12-19T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Charlotte Hornets",
         "abbr": "CHA"
@@ -16399,7 +16399,7 @@
     {
       "id": "2be15495-396e-4a73-bee4-f86a86cb5b80",
       "date_time": "2026-12-19T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Boston Celtics",
         "abbr": "BOS"
@@ -16413,7 +16413,7 @@
     {
       "id": "794d2332-c1c8-4fbf-b8e6-d944c8c14053",
       "date_time": "2026-12-19T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Brooklyn Nets",
         "abbr": "BKN"
@@ -16427,7 +16427,7 @@
     {
       "id": "90a45452-1eee-4293-8b41-5fac26ba4534",
       "date_time": "2026-12-19T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Detroit Pistons",
         "abbr": "DET"
