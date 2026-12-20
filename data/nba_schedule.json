@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:04:25.301351+00:00",
+  "updated_at": "2026-12-20T13:01:06.568323+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16364,7 +16364,7 @@
       },
       "away": {
         "name": "Golden State Warriors",
-        "abbr": "GS"
+        "abbr": "GSW"
       },
       "league": "nba"
     },
@@ -16374,7 +16374,7 @@
       "status": "finished",
       "home": {
         "name": "Washington Wizards",
-        "abbr": "WSH"
+        "abbr": "WAS"
       },
       "away": {
         "name": "New York Knicks",
@@ -16406,7 +16406,7 @@
       },
       "away": {
         "name": "Utah Jazz",
-        "abbr": "UTAH"
+        "abbr": "UTA"
       },
       "league": "nba"
     },
@@ -16458,7 +16458,7 @@
       "status": "finished",
       "home": {
         "name": "New Orleans Pelicans",
-        "abbr": "NO"
+        "abbr": "NOP"
       },
       "away": {
         "name": "Sacramento Kings",
@@ -16500,7 +16500,7 @@
       "status": "finished",
       "home": {
         "name": "San Antonio Spurs",
-        "abbr": "SA"
+        "abbr": "SAS"
       },
       "away": {
         "name": "Chicago Bulls",
