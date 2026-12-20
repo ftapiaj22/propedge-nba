@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:52:23.234403+00:00",
+  "updated_at": "2026-12-20T01:08:35.898018+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16525,7 +16525,7 @@
     {
       "id": "2b3f0005-1111-4f94-9802-db9a5adeeac6",
       "date_time": "2026-12-19T23:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Charlotte Hornets",
         "abbr": "CHA"
@@ -16539,7 +16539,7 @@
     {
       "id": "89572ed1-c748-4649-aff3-fea1a17af7fd",
       "date_time": "2026-12-20T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Atlanta Hawks",
         "abbr": "ATL"
