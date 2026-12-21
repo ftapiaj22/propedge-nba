@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:40:01.546509+00:00",
+  "updated_at": "2026-12-21T07:38:32.013740+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16623,7 +16623,7 @@
     {
       "id": "757ab5f0-6f0a-4935-9542-cbd4fc12ab72",
       "date_time": "2026-12-20T23:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Miami Heat",
         "abbr": "MIA"
@@ -16637,7 +16637,7 @@
     {
       "id": "8a2d07fd-b846-4ebd-887a-3ab68a417450",
       "date_time": "2026-12-20T23:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Cleveland Cavaliers",
         "abbr": "CLE"
@@ -16651,7 +16651,7 @@
     {
       "id": "006acdc2-cb9f-4ff8-9d4a-7bd5ec512e72",
       "date_time": "2026-12-21T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Atlanta Hawks",
         "abbr": "ATL"
@@ -16665,7 +16665,7 @@
     {
       "id": "5ef8c4c0-4159-4342-9762-8a77045d23a7",
       "date_time": "2026-12-21T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "New Orleans Pelicans",
         "abbr": "NO"
@@ -16679,7 +16679,7 @@
     {
       "id": "6da9ded7-e776-4c49-acf8-a4bf8835baba",
       "date_time": "2026-12-21T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Milwaukee Bucks",
         "abbr": "MIL"
@@ -16693,7 +16693,7 @@
     {
       "id": "bf8e82c3-83fd-47f7-b398-b3ba59fcd701",
       "date_time": "2026-12-21T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Boston Celtics",
         "abbr": "BOS"
@@ -16707,7 +16707,7 @@
     {
       "id": "c71482fa-7948-488d-b81b-408b20459a38",
       "date_time": "2026-12-21T03:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "LA Clippers",
         "abbr": "LAC"
