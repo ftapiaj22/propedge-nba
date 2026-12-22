@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:16:22.654497+00:00",
+  "updated_at": "2026-12-22T07:21:35.949512+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16721,7 +16721,7 @@
     {
       "id": "49e6e523-473f-4e41-b9cd-793af4848ca0",
       "date_time": "2026-12-22T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Cleveland Cavaliers",
         "abbr": "CLE"
@@ -16735,7 +16735,7 @@
     {
       "id": "8f76a730-7c45-466f-8da8-2162fdcd0fa1",
       "date_time": "2026-12-22T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Charlotte Hornets",
         "abbr": "CHA"
@@ -16749,7 +16749,7 @@
     {
       "id": "9df4d771-0c44-4579-a4eb-ce393dc87469",
       "date_time": "2026-12-22T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Orlando Magic",
         "abbr": "ORL"
@@ -16763,7 +16763,7 @@
     {
       "id": "f23cdd58-efe9-4af1-839e-f72e87c47312",
       "date_time": "2026-12-22T00:30:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Brooklyn Nets",
         "abbr": "BKN"
@@ -16777,7 +16777,7 @@
     {
       "id": "f758b829-32ef-4bb4-a58b-decce157e6a6",
       "date_time": "2026-12-22T00:30:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Miami Heat",
         "abbr": "MIA"
@@ -16791,7 +16791,7 @@
     {
       "id": "01261761-edb3-4a2e-bf49-398f08c4e53e",
       "date_time": "2026-12-22T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "New Orleans Pelicans",
         "abbr": "NO"
@@ -16805,7 +16805,7 @@
     {
       "id": "5abcb457-a22b-4e4b-ab4d-423675228b44",
       "date_time": "2026-12-22T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "San Antonio Spurs",
         "abbr": "SA"
@@ -16819,7 +16819,7 @@
     {
       "id": "e0be717b-965a-44c7-9855-c7abad4e4807",
       "date_time": "2026-12-22T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Minnesota Timberwolves",
         "abbr": "MIN"
@@ -16833,7 +16833,7 @@
     {
       "id": "e900a19e-f654-4f92-8b71-922fb88315ba",
       "date_time": "2026-12-22T03:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Los Angeles Lakers",
         "abbr": "LAL"
@@ -16847,7 +16847,7 @@
     {
       "id": "bd97676b-e953-46da-8feb-f39440453822",
       "date_time": "2026-12-22T03:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "LA Clippers",
         "abbr": "LAC"
