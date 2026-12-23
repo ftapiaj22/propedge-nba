@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:19:50.782605+00:00",
+  "updated_at": "2026-12-23T07:21:29.356766+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16861,7 +16861,7 @@
     {
       "id": "bf28ae99-61de-4d16-977e-2a0c1759204f",
       "date_time": "2026-12-23T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Washington Wizards",
         "abbr": "WSH"
@@ -16875,7 +16875,7 @@
     {
       "id": "37fc1119-2f77-4059-ab86-34df6d49613e",
       "date_time": "2026-12-23T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Oklahoma City Thunder",
         "abbr": "OKC"
@@ -16889,7 +16889,7 @@
     {
       "id": "4bbc69e2-b411-41bd-88e7-1ba68cbea9d0",
       "date_time": "2026-12-23T03:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Golden State Warriors",
         "abbr": "GS"
