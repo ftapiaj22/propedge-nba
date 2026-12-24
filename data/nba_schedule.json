@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:17:20.879925+00:00",
+  "updated_at": "2026-12-24T07:21:30.803019+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16903,7 +16903,7 @@
     {
       "id": "175f60f2-23d6-432c-b6a2-2b2f054b8e39",
       "date_time": "2026-12-24T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Atlanta Hawks",
         "abbr": "ATL"
@@ -16917,7 +16917,7 @@
     {
       "id": "4b366592-5f63-4de5-9563-02418860c638",
       "date_time": "2026-12-24T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Washington Wizards",
         "abbr": "WSH"
@@ -16931,7 +16931,7 @@
     {
       "id": "d6926297-b1f0-4964-914f-0683f8908f95",
       "date_time": "2026-12-24T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Orlando Magic",
         "abbr": "ORL"
@@ -16945,7 +16945,7 @@
     {
       "id": "26525686-f358-4b3f-9cbc-57afc1d770f0",
       "date_time": "2026-12-24T00:30:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Miami Heat",
         "abbr": "MIA"
@@ -16959,7 +16959,7 @@
     {
       "id": "57721ea8-72aa-4620-9686-e1c253d46d25",
       "date_time": "2026-12-24T00:30:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Brooklyn Nets",
         "abbr": "BKN"
@@ -16973,7 +16973,7 @@
     {
       "id": "b232b8ce-f093-4b33-9c92-a2289c4516e0",
       "date_time": "2026-12-24T00:30:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Boston Celtics",
         "abbr": "BOS"
@@ -16987,7 +16987,7 @@
     {
       "id": "bcbad24d-e9d8-4a88-84d3-9e130f11955e",
       "date_time": "2026-12-24T00:30:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Philadelphia 76ers",
         "abbr": "PHI"
@@ -17001,7 +17001,7 @@
     {
       "id": "fc74d50b-623c-420a-a2f2-4b17cdcde98f",
       "date_time": "2026-12-24T00:30:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "New York Knicks",
         "abbr": "NYK"
@@ -17015,7 +17015,7 @@
     {
       "id": "038aa8a9-15c0-47a3-91b1-5a8f111e79ea",
       "date_time": "2026-12-24T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "New Orleans Pelicans",
         "abbr": "NO"
@@ -17029,7 +17029,7 @@
     {
       "id": "3b44f9c7-663e-49f9-be1b-3830bfd0073f",
       "date_time": "2026-12-24T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Milwaukee Bucks",
         "abbr": "MIL"
@@ -17043,7 +17043,7 @@
     {
       "id": "97fdc3da-c97d-4806-9393-5f55654fd94c",
       "date_time": "2026-12-24T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Memphis Grizzlies",
         "abbr": "MEM"
@@ -17057,7 +17057,7 @@
     {
       "id": "48e8bf1e-7fae-4db6-a1ef-f653c3feb96e",
       "date_time": "2026-12-24T02:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Phoenix Suns",
         "abbr": "PHX"
@@ -17071,7 +17071,7 @@
     {
       "id": "bb8ca6f7-6ba0-4c00-8c59-d542d3719df5",
       "date_time": "2026-12-24T03:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Los Angeles Lakers",
         "abbr": "LAL"
@@ -17085,7 +17085,7 @@
     {
       "id": "c36ffa8b-4578-4259-ba5c-446f1e75bccf",
       "date_time": "2026-12-24T03:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Sacramento Kings",
         "abbr": "SAC"
@@ -17099,7 +17099,7 @@
     {
       "id": "eb6a2c8a-6cac-43a9-989d-7e450b80c8e4",
       "date_time": "2026-12-24T03:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "LA Clippers",
         "abbr": "LAC"
