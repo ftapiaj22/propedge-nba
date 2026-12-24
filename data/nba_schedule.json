@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:21:30.803019+00:00",
+  "updated_at": "2026-12-24T13:12:32.432914+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -16864,7 +16864,7 @@
       "status": "finished",
       "home": {
         "name": "Washington Wizards",
-        "abbr": "WSH"
+        "abbr": "WAS"
       },
       "away": {
         "name": "Toronto Raptors",
@@ -16892,7 +16892,7 @@
       "status": "finished",
       "home": {
         "name": "Golden State Warriors",
-        "abbr": "GS"
+        "abbr": "GSW"
       },
       "away": {
         "name": "Dallas Mavericks",
