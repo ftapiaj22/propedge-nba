@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:57:29.920289+00:00",
+  "updated_at": "2026-12-26T01:14:56.902671+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17113,7 +17113,7 @@
     {
       "id": "c718a4eb-065f-4f2c-9507-42750e64585b",
       "date_time": "2026-12-25T17:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "New York Knicks",
         "abbr": "NYK"
@@ -17127,7 +17127,7 @@
     {
       "id": "bb55a273-d375-43b3-ac03-3555811683cb",
       "date_time": "2026-12-25T19:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Boston Celtics",
         "abbr": "BOS"
@@ -17141,7 +17141,7 @@
     {
       "id": "ff1fca82-e427-48fe-904f-245af9af21ee",
       "date_time": "2026-12-25T22:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Los Angeles Lakers",
         "abbr": "LAL"
