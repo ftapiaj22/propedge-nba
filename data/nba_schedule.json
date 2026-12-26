@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:59:10.075085+00:00",
+  "updated_at": "2026-12-26T18:55:35.702312+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17183,7 +17183,7 @@
     {
       "id": "b47904dd-1db2-44d0-8507-2f9f51e346ba",
       "date_time": "2026-12-26T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Washington Wizards",
         "abbr": "WSH"
