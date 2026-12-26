@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:14:56.902671+00:00",
+  "updated_at": "2026-12-26T07:11:02.916592+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17141,7 +17141,7 @@
     {
       "id": "ff1fca82-e427-48fe-904f-245af9af21ee",
       "date_time": "2026-12-25T22:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Los Angeles Lakers",
         "abbr": "LAL"
@@ -17155,7 +17155,7 @@
     {
       "id": "fdda72bb-7001-4200-8034-bd46520730ca",
       "date_time": "2026-12-26T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Minnesota Timberwolves",
         "abbr": "MIN"
@@ -17169,7 +17169,7 @@
     {
       "id": "d3aeeae8-974a-4cca-9984-41116f615328",
       "date_time": "2026-12-26T03:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Golden State Warriors",
         "abbr": "GS"
