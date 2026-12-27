@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:15:30.248461+00:00",
+  "updated_at": "2026-12-27T13:01:41.194672+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17120,7 +17120,7 @@
       },
       "away": {
         "name": "San Antonio Spurs",
-        "abbr": "SA"
+        "abbr": "SAS"
       },
       "league": "nba"
     },
@@ -17172,7 +17172,7 @@
       "status": "finished",
       "home": {
         "name": "Golden State Warriors",
-        "abbr": "GS"
+        "abbr": "GSW"
       },
       "away": {
         "name": "Denver Nuggets",
@@ -17211,7 +17211,7 @@
     {
       "id": "c6234b1f-2f77-4da3-85f3-f60ff898e370",
       "date_time": "2026-12-26T22:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Utah Jazz",
         "abbr": "UTAH"
@@ -17225,7 +17225,7 @@
     {
       "id": "4c14ef93-ae7a-44eb-b08c-57a633ca0811",
       "date_time": "2026-12-26T23:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Brooklyn Nets",
         "abbr": "BKN"
@@ -17239,7 +17239,7 @@
     {
       "id": "0d44152e-6d1e-4915-beb6-da7d338d071a",
       "date_time": "2026-12-27T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Orlando Magic",
         "abbr": "ORL"
@@ -17253,7 +17253,7 @@
     {
       "id": "39f28bcf-2abc-4f78-9862-4071e484151a",
       "date_time": "2026-12-27T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Chicago Bulls",
         "abbr": "CHI"
@@ -17267,7 +17267,7 @@
     {
       "id": "4fbf3a80-583b-4d80-b625-6ba983a9ce2c",
       "date_time": "2026-12-27T01:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Dallas Mavericks",
         "abbr": "DAL"
@@ -17281,7 +17281,7 @@
     {
       "id": "5f9b0d64-9b52-4ee4-8497-41ef0c21cf23",
       "date_time": "2026-12-27T03:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "LA Clippers",
         "abbr": "LAC"
