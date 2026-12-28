@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:56:01.489587+00:00",
+  "updated_at": "2026-12-28T07:41:18.929308+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17295,7 +17295,7 @@
     {
       "id": "9ff1c3a3-99e3-4aed-bceb-8f71ce2e0f5a",
       "date_time": "2026-12-27T20:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Houston Rockets",
         "abbr": "HOU"
@@ -17309,7 +17309,7 @@
     {
       "id": "062d31ec-84f8-4624-be17-95007d00a33d",
       "date_time": "2026-12-27T23:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Miami Heat",
         "abbr": "MIA"
@@ -17323,7 +17323,7 @@
     {
       "id": "a9db488f-f7a2-4de2-b672-5fc233ccbafa",
       "date_time": "2026-12-27T23:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Sacramento Kings",
         "abbr": "SAC"
@@ -17337,7 +17337,7 @@
     {
       "id": "b6c1e358-1a8a-45e1-ad94-1502df66d763",
       "date_time": "2026-12-27T23:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Orlando Magic",
         "abbr": "ORL"
@@ -17351,7 +17351,7 @@
     {
       "id": "e6d30e15-5dca-4b16-962a-8dbc98e26a2b",
       "date_time": "2026-12-27T23:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "New York Knicks",
         "abbr": "NYK"
@@ -17365,7 +17365,7 @@
     {
       "id": "e6d33ff5-33d5-4f3d-a22e-7f5adef8bd28",
       "date_time": "2026-12-27T23:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Cleveland Cavaliers",
         "abbr": "CLE"
@@ -17379,7 +17379,7 @@
     {
       "id": "48cfd903-85e1-42eb-91ad-323dc9b9d167",
       "date_time": "2026-12-28T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "San Antonio Spurs",
         "abbr": "SA"
@@ -17393,7 +17393,7 @@
     {
       "id": "8d8cd0eb-c91f-496d-8dde-d732657797c6",
       "date_time": "2026-12-28T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Detroit Pistons",
         "abbr": "DET"
@@ -17407,7 +17407,7 @@
     {
       "id": "76db2333-c67f-4f0a-babd-c766d96301d6",
       "date_time": "2026-12-28T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Denver Nuggets",
         "abbr": "DEN"
@@ -17421,7 +17421,7 @@
     {
       "id": "a33b37e8-3dea-4f96-ac1c-269dedcd477d",
       "date_time": "2026-12-28T01:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Golden State Warriors",
         "abbr": "GS"
@@ -17435,7 +17435,7 @@
     {
       "id": "4733baf3-fb72-4d20-896f-fbe2bea8c5bf",
       "date_time": "2026-12-28T02:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Los Angeles Lakers",
         "abbr": "LAL"
@@ -17449,7 +17449,7 @@
     {
       "id": "8c033eeb-a239-420d-8f65-743cd1ce9c7a",
       "date_time": "2026-12-28T02:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "LA Clippers",
         "abbr": "LAC"
