@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:41:18.929308+00:00",
+  "updated_at": "2026-12-29T07:33:13.794231+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17186,7 +17186,7 @@
       "status": "finished",
       "home": {
         "name": "Washington Wizards",
-        "abbr": "WSH"
+        "abbr": "WAS"
       },
       "away": {
         "name": "Portland Trail Blazers",
@@ -17214,7 +17214,7 @@
       "status": "finished",
       "home": {
         "name": "Utah Jazz",
-        "abbr": "UTAH"
+        "abbr": "UTA"
       },
       "away": {
         "name": "Indiana Pacers",
@@ -17232,7 +17232,7 @@
       },
       "away": {
         "name": "New Orleans Pelicans",
-        "abbr": "NO"
+        "abbr": "NOP"
       },
       "league": "nba"
     },
@@ -17463,7 +17463,7 @@
     {
       "id": "2aba5d3a-707c-41f0-b8e8-17e76c3f5332",
       "date_time": "2026-12-29T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Toronto Raptors",
         "abbr": "TOR"
@@ -17477,7 +17477,7 @@
     {
       "id": "1a94baf5-996c-4691-a716-f2bc984d1bc9",
       "date_time": "2026-12-29T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Boston Celtics",
         "abbr": "BOS"
@@ -17491,7 +17491,7 @@
     {
       "id": "bcb162be-77af-463a-874a-1c41c78af83f",
       "date_time": "2026-12-29T02:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Phoenix Suns",
         "abbr": "PHX"
@@ -17505,7 +17505,7 @@
     {
       "id": "04b7c087-7134-450c-952c-77873ec0702c",
       "date_time": "2026-12-29T03:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Denver Nuggets",
         "abbr": "DEN"
