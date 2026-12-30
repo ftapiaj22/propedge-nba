@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:11:27.315393+00:00",
+  "updated_at": "2026-12-30T07:22:13.722166+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17519,7 +17519,7 @@
     {
       "id": "2f002b72-2b07-4a69-98e5-009b0f3d39d8",
       "date_time": "2026-12-30T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Indiana Pacers",
         "abbr": "IND"
@@ -17533,7 +17533,7 @@
     {
       "id": "500baff8-c66e-47f9-8998-590f8499c932",
       "date_time": "2026-12-30T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Atlanta Hawks",
         "abbr": "ATL"
@@ -17547,7 +17547,7 @@
     {
       "id": "8e0114ce-c544-4d90-8be6-e83b1c0a9caa",
       "date_time": "2026-12-30T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Charlotte Hornets",
         "abbr": "CHA"
@@ -17561,7 +17561,7 @@
     {
       "id": "14c8a108-651b-463e-a337-9737e32489fa",
       "date_time": "2026-12-30T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Oklahoma City Thunder",
         "abbr": "OKC"
@@ -17575,7 +17575,7 @@
     {
       "id": "84d7ba23-495a-49df-bec2-6fe31a8d4400",
       "date_time": "2026-12-30T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Memphis Grizzlies",
         "abbr": "MEM"
@@ -17589,7 +17589,7 @@
     {
       "id": "9cfd1653-8536-42a4-9395-dee3b1348bdc",
       "date_time": "2026-12-30T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Dallas Mavericks",
         "abbr": "DAL"
@@ -17603,7 +17603,7 @@
     {
       "id": "b2d0d26e-ba84-4b4e-89a9-8a68ef1a3ce1",
       "date_time": "2026-12-30T03:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Portland Trail Blazers",
         "abbr": "POR"
@@ -17617,7 +17617,7 @@
     {
       "id": "c91591c7-b1ba-4c95-8524-cfb4a2d7dd8f",
       "date_time": "2026-12-30T03:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Sacramento Kings",
         "abbr": "SAC"
@@ -17631,7 +17631,7 @@
     {
       "id": "a4d36494-70a4-4566-a6a3-9f7edaa4803b",
       "date_time": "2026-12-30T03:30:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Los Angeles Lakers",
         "abbr": "LAL"
