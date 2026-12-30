@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:22:13.722166+00:00",
+  "updated_at": "2026-12-30T13:09:03.449044+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17470,7 +17470,7 @@
       },
       "away": {
         "name": "New Orleans Pelicans",
-        "abbr": "NO"
+        "abbr": "NOP"
       },
       "league": "nba"
     },
@@ -17498,7 +17498,7 @@
       },
       "away": {
         "name": "Golden State Warriors",
-        "abbr": "GS"
+        "abbr": "GSW"
       },
       "league": "nba"
     },
