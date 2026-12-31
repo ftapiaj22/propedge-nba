@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:09:03.449044+00:00",
+  "updated_at": "2026-12-31T01:12:12.119920+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17645,7 +17645,7 @@
     {
       "id": "7383466d-b02a-439e-a342-9cb7a671f978",
       "date_time": "2026-12-31T00:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Detroit Pistons",
         "abbr": "DET"
@@ -17659,7 +17659,7 @@
     {
       "id": "6562bdd0-8638-411c-a8ec-18e4e0777aaf",
       "date_time": "2026-12-31T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Toronto Raptors",
         "abbr": "TOR"
