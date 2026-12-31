@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:12:12.119920+00:00",
+  "updated_at": "2026-12-31T13:07:41.659208+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17582,7 +17582,7 @@
       },
       "away": {
         "name": "San Antonio Spurs",
-        "abbr": "SA"
+        "abbr": "SAS"
       },
       "league": "nba"
     },
@@ -17645,7 +17645,7 @@
     {
       "id": "7383466d-b02a-439e-a342-9cb7a671f978",
       "date_time": "2026-12-31T00:00:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Detroit Pistons",
         "abbr": "DET"
@@ -17659,7 +17659,7 @@
     {
       "id": "6562bdd0-8638-411c-a8ec-18e4e0777aaf",
       "date_time": "2026-12-31T00:30:00.000Z",
-      "status": "live",
+      "status": "finished",
       "home": {
         "name": "Toronto Raptors",
         "abbr": "TOR"
@@ -17673,7 +17673,7 @@
     {
       "id": "dc86e801-1b40-4e52-a20b-978df6d1e037",
       "date_time": "2026-12-31T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Chicago Bulls",
         "abbr": "CHI"
@@ -17687,7 +17687,7 @@
     {
       "id": "0a069ae5-894d-4779-bc83-a954ec8806de",
       "date_time": "2026-12-31T02:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Phoenix Suns",
         "abbr": "PHX"
@@ -17701,7 +17701,7 @@
     {
       "id": "902cc5b1-93c5-491d-acff-fcc42749bfb7",
       "date_time": "2026-12-31T02:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Utah Jazz",
         "abbr": "UTAH"
@@ -17715,7 +17715,7 @@
     {
       "id": "15cee15e-3c02-432e-8526-5d0b44a7bc7d",
       "date_time": "2026-12-31T03:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Golden State Warriors",
         "abbr": "GS"
