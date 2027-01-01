@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:07:41.659208+00:00",
+  "updated_at": "2027-01-01T07:26:31.525748+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17729,7 +17729,7 @@
     {
       "id": "1423628c-dd40-47c2-a6a1-3b4fd19ef533",
       "date_time": "2026-12-31T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Charlotte Hornets",
         "abbr": "CHA"
@@ -17743,7 +17743,7 @@
     {
       "id": "536e5e00-1c6c-46a0-a429-7a2cc31b3970",
       "date_time": "2026-12-31T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Cleveland Cavaliers",
         "abbr": "CLE"
@@ -17757,7 +17757,7 @@
     {
       "id": "814207ff-2d58-4296-8790-17ab6bbfe1d6",
       "date_time": "2026-12-31T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Indiana Pacers",
         "abbr": "IND"
@@ -17771,7 +17771,7 @@
     {
       "id": "9d84dde5-5f0b-4343-98cf-9038fa1a9c6a",
       "date_time": "2026-12-31T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Atlanta Hawks",
         "abbr": "ATL"
@@ -17785,7 +17785,7 @@
     {
       "id": "4c67be35-0f06-48d5-8971-49d83a2d0d13",
       "date_time": "2026-12-31T21:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Minnesota Timberwolves",
         "abbr": "MIN"
@@ -17799,7 +17799,7 @@
     {
       "id": "746bf9cd-29f3-4961-9def-20916a1e3e93",
       "date_time": "2026-12-31T23:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Sacramento Kings",
         "abbr": "SAC"
@@ -17813,7 +17813,7 @@
     {
       "id": "1980d26e-6396-4261-9bd4-3468a85394df",
       "date_time": "2027-01-01T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "New Orleans Pelicans",
         "abbr": "NO"
@@ -17827,7 +17827,7 @@
     {
       "id": "7abf771e-880c-403b-9ebd-07f3900b368e",
       "date_time": "2027-01-01T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Oklahoma City Thunder",
         "abbr": "OKC"
@@ -17841,7 +17841,7 @@
     {
       "id": "9c28d61c-824c-4c71-a403-96dc34d0cc19",
       "date_time": "2027-01-01T02:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Phoenix Suns",
         "abbr": "PHX"
