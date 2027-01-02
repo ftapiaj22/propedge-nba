@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:59:07.350540+00:00",
+  "updated_at": "2027-01-02T01:11:53.262225+00:00",
   "source": "Big Balls Sports Data",
   "games": [
     {
@@ -17855,7 +17855,7 @@
     {
       "id": "0ac2f711-3be1-4a61-9e24-3cf363642513",
       "date_time": "2027-01-01T22:00:00.000Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "name": "Washington Wizards",
         "abbr": "WSH"
@@ -17869,7 +17869,7 @@
     {
       "id": "612de48a-84ed-432b-9027-e6c019edc1a6",
       "date_time": "2027-01-02T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Toronto Raptors",
         "abbr": "TOR"
@@ -17883,7 +17883,7 @@
     {
       "id": "f830aa03-bc98-475d-9db0-4d86e9b9eefb",
       "date_time": "2027-01-02T00:30:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Detroit Pistons",
         "abbr": "DET"
@@ -17897,7 +17897,7 @@
     {
       "id": "b71474dc-84ff-4dea-b5b8-a691a0b64104",
       "date_time": "2027-01-02T01:00:00.000Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Milwaukee Bucks",
         "abbr": "MIL"
